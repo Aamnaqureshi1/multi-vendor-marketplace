@@ -83,8 +83,22 @@ function Only({ role, children }) {
   if (user === undefined) return <div className="loading" role="status">Loading</div>;
   // A shopper is sent to sign up (or to log in, if this browser has had an account); staff always log in.
   if (!user) return <Navigate to={role === 'customer' ? authPath(pathname + search) : `/login?next=${encodeURIComponent(pathname + search)}`} replace />;
-  if (user.role !== role) return <Navigate to={homeOf(user)} replace />;
+  if (user.role !== role) return <WrongAccount user={user} role={role} />;
   return children;
+}
+
+// Someone logged in with another kind of account opened this page: say so instead of silently moving them.
+const KIND = { admin: 'an admin', seller: 'a seller', customer: 'a customer' };
+function WrongAccount({ user, role }) {
+  const { leave } = useSession();
+  return (
+    <div className="auth"><div className="auth-card"><Logo />
+      <h1>This page is for {KIND[role]} account</h1>
+      <p className="muted">You are logged in as <b>{user.name}</b> ({user.role}). To open this page, log out and log in with {KIND[role]} account.</p>
+      <button className="btn big" onClick={leave}>Log out and log in again</button>
+      <p className="auth-switch"><Link to={homeOf(user)}>Go back to my account</Link></p>
+    </div></div>
+  );
 }
 
 export function App() {
