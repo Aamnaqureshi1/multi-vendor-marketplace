@@ -1,31 +1,31 @@
 [
  {
   "_id": {
-   "$oid": "6b29610ee232870d922366e5"
+   "$oid": "6b2975b07945456a8961c935"
   },
   "name": "Marketplace Admin",
   "email": "admin@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000001",
   "role": "admin",
   "isBlocked": false,
   "addresses": [],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d922366e6"
+   "$oid": "6b2975b07945456a8961c936"
   },
   "name": "Ayesha Malik",
   "email": "customer@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000002",
   "role": "customer",
   "isBlocked": false,
@@ -36,7 +36,7 @@
     "city": "Lahore",
     "phone": "03000000100",
     "_id": {
-     "$oid": "6b29610ee232870d922366e7"
+     "$oid": "6b2975b07945456a8961c937"
     }
    },
    {
@@ -45,36 +45,36 @@
     "city": "Lahore",
     "phone": "03000000100",
     "_id": {
-     "$oid": "6b29610ee232870d922366e8"
+     "$oid": "6b2975b07945456a8961c938"
     }
    }
   ],
   "wishlist": [
    {
-    "$oid": "6b29610ee232870d92236725"
+    "$oid": "6b2975b07945456a8961c975"
    },
    {
-    "$oid": "6b29610ee232870d9223673b"
+    "$oid": "6b2975b07945456a8961c98b"
    },
    {
-    "$oid": "6b29610ee232870d92236742"
+    "$oid": "6b2975b07945456a8961c992"
    }
   ],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T17:25:35.318Z"
+   "$date": "2026-12-21T18:53:37.955Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d922366e9"
+   "$oid": "6b2975b07945456a8961c939"
   },
   "name": "Bilal Raza",
   "email": "bilal@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000003",
   "role": "customer",
   "isBlocked": false,
@@ -85,26 +85,26 @@
     "city": "Islamabad",
     "phone": "03000000101",
     "_id": {
-     "$oid": "6b29610ee232870d922366ea"
+     "$oid": "6b2975b07945456a8961c93a"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d922366eb"
+   "$oid": "6b2975b07945456a8961c93b"
   },
   "name": "Fatima Noor",
   "email": "fatima@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000004",
   "role": "customer",
   "isBlocked": false,
@@ -115,26 +115,26 @@
     "city": "Karachi",
     "phone": "03000000102",
     "_id": {
-     "$oid": "6b29610ee232870d922366ec"
+     "$oid": "6b2975b07945456a8961c93c"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d922366ed"
+   "$oid": "6b2975b07945456a8961c93d"
   },
   "name": "Usman Tariq",
   "email": "usman@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000005",
   "role": "customer",
   "isBlocked": false,
@@ -145,7 +145,7 @@
     "city": "Rawalpindi",
     "phone": "03000000103",
     "_id": {
-     "$oid": "6b29610ee232870d922366ee"
+     "$oid": "6b2975b07945456a8961c93e"
     }
    },
    {
@@ -154,26 +154,26 @@
     "city": "Rawalpindi",
     "phone": "03000000103",
     "_id": {
-     "$oid": "6b29610ee232870d922366ef"
+     "$oid": "6b2975b07945456a8961c93f"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d922366f0"
+   "$oid": "6b2975b07945456a8961c940"
   },
   "name": "Zainab Hussain",
   "email": "zainab@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000006",
   "role": "customer",
   "isBlocked": false,
@@ -184,26 +184,26 @@
     "city": "Multan",
     "phone": "03000000104",
     "_id": {
-     "$oid": "6b29610ee232870d922366f1"
+     "$oid": "6b2975b07945456a8961c941"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d922366f2"
+   "$oid": "6b2975b07945456a8961c942"
   },
   "name": "Hassan Javed",
   "email": "hassan@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000007",
   "role": "customer",
   "isBlocked": false,
@@ -214,26 +214,26 @@
     "city": "Faisalabad",
     "phone": "03000000105",
     "_id": {
-     "$oid": "6b29610ee232870d922366f3"
+     "$oid": "6b2975b07945456a8961c943"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d922366f4"
+   "$oid": "6b2975b07945456a8961c944"
   },
   "name": "Maryam Iqbal",
   "email": "maryam@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000008",
   "role": "customer",
   "isBlocked": false,
@@ -244,7 +244,7 @@
     "city": "Peshawar",
     "phone": "03000000106",
     "_id": {
-     "$oid": "6b29610ee232870d922366f5"
+     "$oid": "6b2975b07945456a8961c945"
     }
    },
    {
@@ -253,26 +253,26 @@
     "city": "Peshawar",
     "phone": "03000000106",
     "_id": {
-     "$oid": "6b29610ee232870d922366f6"
+     "$oid": "6b2975b07945456a8961c946"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d922366f7"
+   "$oid": "6b2975b07945456a8961c947"
   },
   "name": "Danish Qazi",
   "email": "danish@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000009",
   "role": "customer",
   "isBlocked": false,
@@ -283,26 +283,26 @@
     "city": "Hyderabad",
     "phone": "03000000107",
     "_id": {
-     "$oid": "6b29610ee232870d922366f8"
+     "$oid": "6b2975b07945456a8961c948"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d922366f9"
+   "$oid": "6b2975b07945456a8961c949"
   },
   "name": "Sana Yousaf",
   "email": "sana@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000010",
   "role": "customer",
   "isBlocked": false,
@@ -313,26 +313,26 @@
     "city": "Sialkot",
     "phone": "03000000108",
     "_id": {
-     "$oid": "6b29610ee232870d922366fa"
+     "$oid": "6b2975b07945456a8961c94a"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d922366fb"
+   "$oid": "6b2975b07945456a8961c94b"
   },
   "name": "Omer Farooq",
   "email": "omer@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000011",
   "role": "customer",
   "isBlocked": false,
@@ -343,7 +343,7 @@
     "city": "Lahore",
     "phone": "03000000109",
     "_id": {
-     "$oid": "6b29610ee232870d922366fc"
+     "$oid": "6b2975b07945456a8961c94c"
     }
    },
    {
@@ -352,26 +352,26 @@
     "city": "Lahore",
     "phone": "03000000109",
     "_id": {
-     "$oid": "6b29610ee232870d922366fd"
+     "$oid": "6b2975b07945456a8961c94d"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d922366fe"
+   "$oid": "6b2975b07945456a8961c94e"
   },
   "name": "Hina Shah",
   "email": "hina@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000012",
   "role": "customer",
   "isBlocked": false,
@@ -382,26 +382,26 @@
     "city": "Karachi",
     "phone": "03000000110",
     "_id": {
-     "$oid": "6b29610ee232870d922366ff"
+     "$oid": "6b2975b07945456a8961c94f"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236700"
+   "$oid": "6b2975b07945456a8961c950"
   },
   "name": "Talha Saeed",
   "email": "talha@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000013",
   "role": "customer",
   "isBlocked": false,
@@ -412,26 +412,26 @@
     "city": "Islamabad",
     "phone": "03000000111",
     "_id": {
-     "$oid": "6b29610ee232870d92236701"
+     "$oid": "6b2975b07945456a8961c951"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236702"
+   "$oid": "6b2975b07945456a8961c952"
   },
   "name": "Noor Fatima",
   "email": "noor@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000014",
   "role": "customer",
   "isBlocked": false,
@@ -442,7 +442,7 @@
     "city": "Quetta",
     "phone": "03000000112",
     "_id": {
-     "$oid": "6b29610ee232870d92236703"
+     "$oid": "6b2975b07945456a8961c953"
     }
    },
    {
@@ -451,26 +451,26 @@
     "city": "Quetta",
     "phone": "03000000112",
     "_id": {
-     "$oid": "6b29610ee232870d92236704"
+     "$oid": "6b2975b07945456a8961c954"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236705"
+   "$oid": "6b2975b07945456a8961c955"
   },
   "name": "Ahmed Kamal",
   "email": "ahmed@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000015",
   "role": "customer",
   "isBlocked": false,
@@ -481,26 +481,26 @@
     "city": "Karachi",
     "phone": "03000000113",
     "_id": {
-     "$oid": "6b29610ee232870d92236706"
+     "$oid": "6b2975b07945456a8961c956"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236707"
+   "$oid": "6b2975b07945456a8961c957"
   },
   "name": "Iqra Aslam",
   "email": "iqra@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000016",
   "role": "customer",
   "isBlocked": false,
@@ -511,196 +511,196 @@
     "city": "Lahore",
     "phone": "03000000114",
     "_id": {
-     "$oid": "6b29610ee232870d92236708"
+     "$oid": "6b2975b07945456a8961c958"
     }
    }
   ],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d9223671d"
+   "$oid": "6b2975b07945456a8961c96d"
   },
   "name": "Imran Sheikh",
   "email": "seller@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000017",
   "role": "seller",
   "isBlocked": false,
   "addresses": [],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236722"
+   "$oid": "6b2975b07945456a8961c972"
   },
   "name": "Shazia Soomro",
   "email": "sindh-crafts@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000018",
   "role": "seller",
   "isBlocked": false,
   "addresses": [],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236728"
+   "$oid": "6b2975b07945456a8961c978"
   },
   "name": "Saima Ansari",
   "email": "multan-blue-pottery@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000019",
   "role": "seller",
   "isBlocked": false,
   "addresses": [],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d9223672e"
+   "$oid": "6b2975b07945456a8961c97e"
   },
   "name": "Yousaf Afridi",
   "email": "chamra-house@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000020",
   "role": "seller",
   "isBlocked": false,
   "addresses": [],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236735"
+   "$oid": "6b2975b07945456a8961c985"
   },
   "name": "Hamza Memon",
   "email": "gadget-gali@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000021",
   "role": "seller",
   "isBlocked": false,
   "addresses": [],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d9223673d"
+   "$oid": "6b2975b07945456a8961c98d"
   },
   "name": "Rabia Siddiqui",
   "email": "kitab-ghar@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000022",
   "role": "seller",
   "isBlocked": false,
   "addresses": [],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236743"
+   "$oid": "6b2975b07945456a8961c993"
   },
   "name": "Karim Baig",
   "email": "hunza-dry-fruits@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000023",
   "role": "seller",
   "isBlocked": false,
   "addresses": [],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d9223674b"
+   "$oid": "6b2975b07945456a8961c99b"
   },
   "name": "Adnan Butt",
   "email": "sialkot-sports@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000024",
   "role": "seller",
   "isBlocked": false,
   "addresses": [],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236750"
+   "$oid": "6b2975b07945456a8961c9a0"
   },
   "name": "Sher Alam",
   "email": "swat-woollens@mart.test",
-  "passwordHash": "$2b$10$u7Yf/U5qM.sEiw71h0YHq.HjiEQ.PxfmsffbeqNl10rLXCF.VEXp6",
+  "passwordHash": "$2b$10$JBgIG9GLBH81q9Tpcs99pedH4a4.N1Z2.US5zgjJRc6V96EsKrBiy",
   "phone": "03000000025",
   "role": "seller",
   "isBlocked": false,
   "addresses": [],
   "wishlist": [],
   "createdAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "updatedAt": {
-   "$date": "2025-12-06T17:25:34.235Z"
+   "$date": "2025-12-06T18:53:36.580Z"
   },
   "__v": 0
  }
