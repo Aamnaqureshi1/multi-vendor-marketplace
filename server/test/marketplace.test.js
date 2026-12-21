@@ -49,7 +49,7 @@ before(async () => {
   await seed();
   server = app.listen(0); await new Promise((r) => server.once('listening', r));
   base = `http://127.0.0.1:${server.address().port}/api`;
-  for (const [who, email] of Object.entries({ customer: 'customer', other: 'bilal', seller: 'seller', seller2: 'gadget-gali', pendingSeller: 'swat-woollens', admin: 'admin' })) {
+  for (const [who, email] of Object.entries({ customer: 'customer', other: 'bilal', seller: 'seller', seller2: 'tech-bazaar', pendingSeller: 'swat-woollens', admin: 'admin' })) {
     tokens[who] = (await ok(null, 'POST', '/auth/login', { email: `${email}@mart.test`, password: 'Demo@1234' })).token;
   }
 });
@@ -252,9 +252,9 @@ test('admin: approve and suspend a store, block a user, manage riders', async ()
   const s = await M.Seller.findOne({ storeName: 'Swat Woollens' }).lean();
   await ok('admin', 'POST', `/admin/sellers/${s._id}/status`, { status: 'approved' });
   assert.equal((await ok('pendingSeller', 'GET', '/seller/products')).total, 0);
-  const g = await M.Seller.findOne({ storeName: 'Gadget Gali' }).lean();
+  const g = await M.Seller.findOne({ storeName: 'Tech Bazaar' }).lean();
   await ok('admin', 'POST', `/admin/sellers/${g._id}/status`, { status: 'suspended', reason: 'Test' });
-  assert.equal((await ok(null, 'GET', '/products?store=gadget-gali')).total, 0);
+  assert.equal((await ok(null, 'GET', '/products?store=tech-bazaar')).total, 0);
   await ok('admin', 'POST', `/admin/sellers/${g._id}/status`, { status: 'approved' });
   const u = await M.User.findOne({ email: 'bilal@mart.test' }).lean();
   await ok('admin', 'PATCH', `/admin/users/${u._id}`, { isBlocked: true });

@@ -1,10 +1,10 @@
 [
  {
   "_id": {
-   "$oid": "6b29610ee232870d9223671e"
+   "$oid": "6b2961cf3b0b798c4bb5b183"
   },
   "user": {
-   "$oid": "6b29610ee232870d9223671d"
+   "$oid": "6b2961cf3b0b798c4bb5b182"
   },
   "storeName": "Noor Textiles",
   "slug": "noor-textiles",
@@ -24,19 +24,19 @@
    "averageRating": 4.46
   },
   "createdAt": {
-   "$date": "2025-12-16T17:25:34.235Z"
+   "$date": "2025-12-16T17:28:47.839Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T17:25:35.338Z"
+   "$date": "2026-12-21T17:28:48.981Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236723"
+   "$oid": "6b2961d03b0b798c4bb5b188"
   },
   "user": {
-   "$oid": "6b29610ee232870d92236722"
+   "$oid": "6b2961d03b0b798c4bb5b187"
   },
   "storeName": "Sindh Crafts",
   "slug": "sindh-crafts",
@@ -56,19 +56,19 @@
    "averageRating": 4.36
   },
   "createdAt": {
-   "$date": "2025-12-16T17:25:34.235Z"
+   "$date": "2025-12-16T17:28:47.839Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T17:25:35.342Z"
+   "$date": "2026-12-21T17:28:48.985Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236729"
+   "$oid": "6b2961d03b0b798c4bb5b18e"
   },
   "user": {
-   "$oid": "6b29610ee232870d92236728"
+   "$oid": "6b2961d03b0b798c4bb5b18d"
   },
   "storeName": "Multan Blue Pottery",
   "slug": "multan-blue-pottery",
@@ -88,19 +88,19 @@
    "averageRating": 4.43
   },
   "createdAt": {
-   "$date": "2025-12-16T17:25:34.235Z"
+   "$date": "2025-12-16T17:28:47.839Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T17:25:35.346Z"
+   "$date": "2026-12-21T17:28:48.989Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d9223672f"
+   "$oid": "6b2961d03b0b798c4bb5b194"
   },
   "user": {
-   "$oid": "6b29610ee232870d9223672e"
+   "$oid": "6b2961d03b0b798c4bb5b193"
   },
   "storeName": "Chamra House",
   "slug": "chamra-house",
@@ -120,22 +120,22 @@
    "averageRating": 4.45
   },
   "createdAt": {
-   "$date": "2025-12-16T17:25:34.235Z"
+   "$date": "2025-12-16T17:28:47.839Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T17:25:35.351Z"
+   "$date": "2026-12-21T17:28:48.993Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236736"
+   "$oid": "6b2961d03b0b798c4bb5b19b"
   },
   "user": {
-   "$oid": "6b29610ee232870d92236735"
+   "$oid": "6b2961d03b0b798c4bb5b19a"
   },
-  "storeName": "Gadget Gali",
-  "slug": "gadget-gali",
+  "storeName": "Tech Bazaar",
+  "slug": "tech-bazaar",
   "description": "Everyday electronics, checked before they leave the shop.",
   "city": "Karachi",
   "color": "#4A3A9E",
@@ -152,19 +152,19 @@
    "averageRating": 4.5
   },
   "createdAt": {
-   "$date": "2025-12-16T17:25:34.235Z"
+   "$date": "2025-12-16T17:28:47.839Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T17:25:35.355Z"
+   "$date": "2026-12-21T17:28:48.997Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d9223673e"
+   "$oid": "6b2961d03b0b798c4bb5b1a3"
   },
   "user": {
-   "$oid": "6b29610ee232870d9223673d"
+   "$oid": "6b2961d03b0b798c4bb5b1a2"
   },
   "storeName": "Kitab Ghar",
   "slug": "kitab-ghar",
@@ -184,19 +184,19 @@
    "averageRating": 4.45
   },
   "createdAt": {
-   "$date": "2025-12-16T17:25:34.235Z"
+   "$date": "2025-12-16T17:28:47.839Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T17:25:35.360Z"
+   "$date": "2026-12-21T17:28:49.003Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236744"
+   "$oid": "6b2961d03b0b798c4bb5b1a9"
   },
   "user": {
-   "$oid": "6b29610ee232870d92236743"
+   "$oid": "6b2961d03b0b798c4bb5b1a8"
   },
   "storeName": "Hunza Dry Fruits",
   "slug": "hunza-dry-fruits",
@@ -216,19 +216,19 @@
    "averageRating": 4.38
   },
   "createdAt": {
-   "$date": "2025-12-16T17:25:34.235Z"
+   "$date": "2025-12-16T17:28:47.839Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T17:25:35.365Z"
+   "$date": "2026-12-21T17:28:49.007Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d9223674c"
+   "$oid": "6b2961d03b0b798c4bb5b1b1"
   },
   "user": {
-   "$oid": "6b29610ee232870d9223674b"
+   "$oid": "6b2961d03b0b798c4bb5b1b0"
   },
   "storeName": "Sialkot Sports",
   "slug": "sialkot-sports",
@@ -248,19 +248,19 @@
    "averageRating": 4.29
   },
   "createdAt": {
-   "$date": "2025-12-16T17:25:34.235Z"
+   "$date": "2025-12-16T17:28:47.839Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T17:25:35.368Z"
+   "$date": "2026-12-21T17:28:49.013Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29610ee232870d92236751"
+   "$oid": "6b2961d03b0b798c4bb5b1b6"
   },
   "user": {
-   "$oid": "6b29610ee232870d92236750"
+   "$oid": "6b2961d03b0b798c4bb5b1b5"
   },
   "storeName": "Swat Woollens",
   "slug": "swat-woollens",
@@ -280,10 +280,10 @@
    "averageRating": 0
   },
   "createdAt": {
-   "$date": "2026-12-21T17:25:34.536Z"
+   "$date": "2026-12-21T17:28:48.122Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T17:25:34.536Z"
+   "$date": "2026-12-21T17:28:48.122Z"
   },
   "__v": 0
  }

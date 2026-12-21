@@ -39,7 +39,7 @@ const STORES = [
     ['Leather wallet', 'Bags and accessories', 1250, 44, 'wallet', 'Two-tone bifold wallet with six card slots and a coin pocket.'],
     ['Leather laptop bag', 'Bags and accessories', 9600, 6, 'laptop-bag', 'Fits a 15-inch laptop. Brass zips and an adjustable shoulder strap.'],
     ['Leather belt', 'Bags and accessories', 1450, 31, 'belt', 'Textured black leather belt with a steel buckle, 35 mm wide.']]],
-  ['Gadget Gali', 'Hamza Memon', 'Karachi', '#4A3A9E', 'Everyday electronics, checked before they leave the shop.', [
+  ['Tech Bazaar', 'Hamza Memon', 'Karachi', '#4A3A9E', 'Everyday electronics, checked before they leave the shop.', [
     ['Wireless earbuds', 'Electronics', 4500, 33, 'earbuds', 'Bluetooth earbuds with a charging case and 24 hours of battery in total.'],
     ['Power bank 20,000 mAh', 'Electronics', 5200, 21, 'powerbank', 'Four ports: two USB-A and two USB-C. LEDs show the remaining charge.'],
     ['Gaming keyboard', 'Electronics', 11900, 0, 'keyboard', 'Full-size wired keyboard with backlit keys and a number pad.'],
