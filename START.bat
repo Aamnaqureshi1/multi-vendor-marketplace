@@ -1,5 +1,5 @@
 @echo off
-title Galli marketplace
+title MultiMart marketplace
 cd /d "%~dp0"
 where node >nul 2>nul
 if errorlevel 1 (
@@ -15,7 +15,7 @@ if not exist node_modules (
     exit /b 1
   )
 )
-echo When you see "Galli marketplace is running", open http://localhost:4000 in Chrome.
+echo When you see "MultiMart marketplace is running", open http://localhost:4000 in Chrome.
 echo Keep this window open. Press Ctrl+C to stop.
 call npm start
 pause

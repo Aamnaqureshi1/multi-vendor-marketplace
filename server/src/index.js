@@ -20,7 +20,7 @@ tick();
 const server = app.listen(config.port, (err) => {
   if (err) { console.error(err.code === 'EADDRINUSE' ? `Port ${config.port} is busy. Set another PORT in server/.env.` : err.message); disconnect().finally(() => process.exit(1)); return; }
   console.log(`Payment gateways: ${Object.keys(gateways).join(', ')}, cash on delivery`);
-  console.log(`\n  Galli marketplace is running: http://localhost:${config.port}\n`);
+  console.log(`\n  MultiMart marketplace is running: http://localhost:${config.port}\n`);
 });
 let stopping = false;
 for (const s of ['SIGINT', 'SIGTERM']) process.on(s, () => {

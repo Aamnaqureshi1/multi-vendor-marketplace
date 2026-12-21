@@ -46,7 +46,7 @@ export function Home() {
   return (
     <>
       <section className="street">
-        <div className="wrap"><h1>Walk down the galli. Every door is a different shop.</h1><p>Ajrak from Hyderabad, pottery from Multan, chappals from Peshawar. Fill one cart and each shop sends its own package.</p></div>
+        <div className="wrap"><h1>Many shops, one cart. Every door is a different seller.</h1><p>Ajrak from Hyderabad, pottery from Multan, chappals from Peshawar. Fill one cart and each shop sends its own package.</p></div>
         <Load of={stores}>{(list) => <div className="lane" tabIndex={0} role="group" aria-label="Shops">{list.map((s) => <Shopfront key={s._id} s={s} />)}</div>}</Load>
       </section>
       <div className="wrap page">

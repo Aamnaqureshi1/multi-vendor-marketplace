@@ -10,7 +10,7 @@ import { ReviewsPage } from './pages/reviews.jsx';
 import * as S from './pages/seller.jsx';
 import * as A from './pages/admin.jsx';
 
-export const Logo = () => <Link to="/" className="logo"><img src="/icon.svg" alt="" width="34" height="34" />Galli</Link>;
+export const Logo = () => <Link to="/" className="logo"><img src="/icon.svg" alt="" width="34" height="34" />MultiMart</Link>;
 export const homeOf = (user) => ({ admin: '/admin', seller: '/seller', customer: '/dashboard' }[user?.role] || '/');
 
 function ShopLayout() {
@@ -32,7 +32,7 @@ function ShopLayout() {
         </nav>
       </div></header>
       <main id="main"><Outlet /></main>
-      <footer className="foot"><div className="wrap"><p><b>Galli</b> A semester project for Advanced Database Systems, COMSATS University Islamabad. The shops and people are sample data, and no real money is taken.</p><nav aria-label="Footer"><Link to="/register?role=seller">Open a shop</Link><Link to="/photo-credits">Photo credits</Link></nav></div></footer>
+      <footer className="foot"><div className="wrap"><p><b>MultiMart</b> A semester project for Advanced Database Systems, COMSATS University Islamabad. The shops and people are sample data, and no real money is taken.</p><nav aria-label="Footer"><Link to="/register?role=seller">Open a shop</Link><Link to="/photo-credits">Photo credits</Link></nav></div></footer>
     </>
   );
 }

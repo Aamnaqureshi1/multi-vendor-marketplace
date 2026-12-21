@@ -31,7 +31,7 @@ const stripeGateway = {
       mode: 'payment',
       customer_email: email,
       client_reference_id: txn.reference,
-      line_items: [{ quantity: 1, price_data: { currency: 'pkr', unit_amount: paisa(txn.amount), product_data: { name: `Galli order ${order.orderNumber}` } } }],
+      line_items: [{ quantity: 1, price_data: { currency: 'pkr', unit_amount: paisa(txn.amount), product_data: { name: `MultiMart order ${order.orderNumber}` } } }],
       success_url: `${back}?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${back}?payment=stopped`,
     }, { idempotencyKey: txn.reference });

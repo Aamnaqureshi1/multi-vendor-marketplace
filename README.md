@@ -1,4 +1,4 @@
-# Galli: Multi-Vendor E-Commerce Marketplace
+# MultiMart: Multi-Vendor E-Commerce Marketplace
 
 Advanced Database Systems, semester project. MongoDB, Express, React, Node.js.
 
