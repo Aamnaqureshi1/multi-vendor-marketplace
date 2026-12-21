@@ -101,7 +101,7 @@ router.post('/sandbox/:id', allow('customer'), async (req, res) => {
   // Like a real gateway: send a signed message, and let the webhook handler verify it. Only the last 4 digits are kept.
   const raw = JSON.stringify({ type: result.ok ? 'payment.succeeded' : 'payment.failed', sessionId: t.gatewaySession, amount: t.amount, last4: card.slice(-4), reason: result.reason, paymentId: `sbx_pay_${crypto.randomBytes(8).toString('hex')}` });
   await sandboxWebhook(raw, signSandbox(raw));
-  if (!result.ok) fail(402, `${result.reason} Go back to your order to try again.`);
+  if (!result.ok) fail(402, result.reason);
   res.json({ order: t.order });
 });
 

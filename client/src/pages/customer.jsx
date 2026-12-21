@@ -116,6 +116,12 @@ export function PayPage() {
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const go = useNavigate(), form = useRef();
+  useEffect(() => { setError(''); setBusy(false); }, [id]); // a new payment page opened for another try
+  const retry = async (order) => { // after a decline: open a fresh payment for the same order
+    setBusy(true); setError('');
+    try { openPayment((await api(`/orders/${order}/pay`, { method: 'POST' })).paymentUrl, go); }
+    catch (x) { setError(x.message); setBusy(false); }
+  };
   const submit = async (e) => {
     const body = formData(e); setBusy(true); setError('');
     try { const r = await api(`/sandbox/${id}`, { method: 'POST', body }); go(`/orders/${r.order}?payment=done`, { replace: true }); }
@@ -124,15 +130,17 @@ export function PayPage() {
   const fill = (n) => { const f = form.current.elements; f.card.value = n; f.expiry.value = '12/40'; f.cvc.value = '123'; };
   return (
     <main className="pay"><Load of={pay}>{(p) => (
-      <div className="panel form"><p className="notice"><CreditCard size={18} aria-hidden /><span>Practice payment gateway. No money moves. Never enter a real card.</span></p>
-        <h1>{rs(p.amount)}</h1><p>Order {p.orderNumber}</p>
+      <div className="panel form"><Link to="/" className="logo"><img src="/icon.svg" alt="" width="34" height="34" />MultiMart</Link>
+        <p className="notice"><CreditCard size={18} aria-hidden /><span>Practice payment gateway. No money moves. Never enter a real card.</span></p>
+        <p className="muted">Amount to pay</p><h1>{rs(p.amount)}</h1><p>Order {p.orderNumber}</p>
         {error && <p className="notice bad" role="alert"><span>{error}</span></p>}
         {p.status === 'pending' ? <><form ref={form} className="form" onSubmit={submit} autoComplete="off">
           <Field label="Test card number" name="card" inputMode="numeric" placeholder="4242 4242 4242 4242" required maxLength={23} />
           <div className="two"><Field label="Expiry (MM/YY)" name="expiry" placeholder="12/40" required maxLength={5} /><Field label="CVC" name="cvc" inputMode="numeric" placeholder="123" required maxLength={3} /></div>
           <button className="btn big" disabled={busy}>Pay {rs(p.amount)}</button></form>
           <div className="test-cards"><h2>Test cards</h2>{[['4242 4242 4242 4242', 'Payment works'], ['4000 0000 0000 0002', 'Bank declines'], ['4000 0000 0000 9995', 'Not enough balance']].map(([n, l]) => <button type="button" key={n} onClick={() => fill(n)}><span>{n}</span>{l}</button>)}</div></>
-          : <p>This payment is closed ({words(p.status).toLowerCase()}).</p>}
+          : p.status === 'failed' ? <><p>This card did not work. You can try again with another card.</p><button type="button" className="btn big" disabled={busy} onClick={() => retry(p.order)}>Try another card</button></>
+            : <p>This payment is closed ({words(p.status).toLowerCase()}).</p>}
         <Link to={`/orders/${p.order}`}>Back to the order</Link></div>)}</Load></main>
   );
 }
