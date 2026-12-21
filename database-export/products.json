@@ -1,0 +1,2780 @@
+[
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e75"
+  },
+  "name": "Embroidered suit, 3 piece",
+  "description": "Shirt, trouser and dupatta in soft georgette with hand-embroidered flowers. Available in pink, orange and teal.",
+  "price": 5450,
+  "oldPrice": 7200,
+  "discountPercent": 24,
+  "stock": 38,
+  "image": "/products/suit.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 49,
+  "ratingSum": 58,
+  "ratingCount": 14,
+  "averageRating": 4.14,
+  "createdAt": {
+   "$date": "2025-12-21T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57694b5"
+    },
+    "customerName": "Ayesha Malik",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-10-02T12:31:40.795Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769454"
+    },
+    "customerName": "Hina Shah",
+    "rating": 4,
+    "comment": "Works well so far.",
+    "createdAt": {
+     "$date": "2026-09-16T17:53:40.644Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769404"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-09-04T11:04:29.926Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769284"
+    },
+    "customerName": "Ahmed Kamal",
+    "rating": 3,
+    "comment": "It is fine for the price, nothing special.",
+    "createdAt": {
+     "$date": "2026-07-04T03:08:37.980Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576916c"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-05-19T06:11:40.111Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.988Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e8c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e75"
+  },
+  "name": "Cotton kurta for men",
+  "description": "Off-white cotton-silk kurta with gold embroidery on the front and a band collar.",
+  "price": 2200,
+  "discountPercent": 0,
+  "stock": 24,
+  "image": "/products/kurta.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 42,
+  "ratingSum": 40,
+  "ratingCount": 9,
+  "averageRating": 4.44,
+  "createdAt": {
+   "$date": "2026-01-05T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57695ff"
+    },
+    "customerName": "Danish Qazi",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-11-22T23:49:57.239Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769557"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-10-28T23:19:21.018Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576949b"
+    },
+    "customerName": "Zainab Hussain",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-09-26T21:24:44.991Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576932a"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-08-01T06:14:27.799Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769270"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-06-29T04:33:45.484Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.990Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e75"
+  },
+  "name": "Embroidered wool shawl",
+  "description": "Black wool shawl with multicolour floral embroidery, 2 metres long.",
+  "price": 6800,
+  "oldPrice": 8500,
+  "discountPercent": 19,
+  "stock": 4,
+  "image": "/products/shawl.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 50,
+  "ratingSum": 58,
+  "ratingCount": 12,
+  "averageRating": 4.83,
+  "createdAt": {
+   "$date": "2026-01-20T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769693"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-12-15T05:56:33.797Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769556"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-10-26T08:05:13.220Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576954b"
+    },
+    "customerName": "Talha Saeed",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-10-25T02:54:54.806Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576946e"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-09-20T10:12:52.271Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57691a5"
+    },
+    "customerName": "Ayesha Malik",
+    "rating": 4,
+    "comment": "Works well so far.",
+    "createdAt": {
+     "$date": "2026-05-26T12:36:05.240Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.992Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e90"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e75"
+  },
+  "name": "Ajrak chadar",
+  "description": "Block-printed cotton ajrak in deep red and black, 2.5 metres long.",
+  "price": 2600,
+  "discountPercent": 0,
+  "stock": 27,
+  "image": "/products/ajrak.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 26,
+  "ratingSum": 41,
+  "ratingCount": 10,
+  "averageRating": 4.1,
+  "createdAt": {
+   "$date": "2025-12-24T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57695d3"
+    },
+    "customerName": "Maryam Iqbal",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-11-15T04:00:42.694Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576948b"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 3,
+    "comment": "It is fine for the price, nothing special.",
+    "createdAt": {
+     "$date": "2026-09-25T19:46:19.564Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769477"
+    },
+    "customerName": "Zainab Hussain",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-09-22T22:32:49.137Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769281"
+    },
+    "customerName": "Ahmed Kamal",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-07-03T09:04:01.972Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57691f2"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-06-08T10:47:02.440Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.994Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e91"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e76"
+  },
+  "name": "Ralli quilt",
+  "description": "Handmade patchwork ralli in red, black and white. Fits a single bed.",
+  "price": 7900,
+  "oldPrice": 9900,
+  "discountPercent": 20,
+  "stock": 8,
+  "image": "/products/ralli.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 21,
+  "ratingSum": 36,
+  "ratingCount": 8,
+  "averageRating": 4.5,
+  "createdAt": {
+   "$date": "2026-01-08T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57696a6"
+    },
+    "customerName": "Hina Shah",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-12-19T14:33:30.665Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769170"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-05-18T01:48:18.541Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57690f3"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 3,
+    "comment": "It is fine for the price, nothing special.",
+    "createdAt": {
+     "$date": "2026-04-28T18:08:44.870Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57690e9"
+    },
+    "customerName": "Zainab Hussain",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-04-26T18:58:23.410Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57690d6"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-04-22T14:00:44.926Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.998Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e92"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e75"
+  },
+  "name": "Sindhi cap",
+  "description": "Traditional Sindhi topi with thread embroidery and the classic front cut.",
+  "price": 1200,
+  "discountPercent": 0,
+  "stock": 35,
+  "image": "/products/sindhi-cap.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 8,
+  "ratingSum": 20,
+  "ratingCount": 4,
+  "averageRating": 5,
+  "createdAt": {
+   "$date": "2026-01-23T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769540"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-10-25T02:30:31.202Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57693e3"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-08-29T14:46:46.529Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576937f"
+    },
+    "customerName": "Ayesha Malik",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-08-13T15:53:20.830Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5768fc2"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-03-04T23:05:47.337Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.996Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e93"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e78"
+  },
+  "name": "Colourful bangles, set of 12",
+  "description": "Thread-wrapped bangles in bright colours. Sizes 2.4 to 2.8.",
+  "price": 450,
+  "oldPrice": 700,
+  "discountPercent": 35,
+  "stock": 80,
+  "image": "/products/bangles.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 27,
+  "ratingSum": 47,
+  "ratingCount": 11,
+  "averageRating": 4.27,
+  "createdAt": {
+   "$date": "2026-02-07T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57696a5"
+    },
+    "customerName": "Hina Shah",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-12-20T00:35:51.458Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576961b"
+    },
+    "customerName": "Maryam Iqbal",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-11-25T13:29:54.713Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769530"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-10-21T18:57:45.616Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57694fb"
+    },
+    "customerName": "Ayesha Malik",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-10-14T01:44:23.711Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769462"
+    },
+    "customerName": "Noor Fatima",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-09-19T12:37:10.571Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e96"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e76"
+  },
+  "name": "Blue pottery vase",
+  "description": "Large hand-painted vase with a floral pattern and a garden scene. 45 cm tall.",
+  "price": 4850,
+  "oldPrice": 5900,
+  "discountPercent": 17,
+  "stock": 17,
+  "image": "/products/vase.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 18,
+  "ratingSum": 35,
+  "ratingCount": 8,
+  "averageRating": 4.38,
+  "createdAt": {
+   "$date": "2025-12-27T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57695f7"
+    },
+    "customerName": "Bilal Raza",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-11-22T10:11:37.459Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576952a"
+    },
+    "customerName": "Danish Qazi",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-10-22T05:23:18.332Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57694ee"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-10-12T14:12:13.352Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57693a6"
+    },
+    "customerName": "Talha Saeed",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-08-19T16:51:25.172Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57691e2"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-06-05T04:04:15.170Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.004Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e97"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e76"
+  },
+  "name": "Painted pottery gift set",
+  "description": "Two vases, a covered jar and a decorative bowl, painted in blue and white.",
+  "price": 6400,
+  "discountPercent": 0,
+  "stock": 9,
+  "image": "/products/pottery-set.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 9,
+  "ratingSum": 18,
+  "ratingCount": 4,
+  "averageRating": 4.5,
+  "createdAt": {
+   "$date": "2026-01-11T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769683"
+    },
+    "customerName": "Noor Fatima",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-12-13T23:14:02.099Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57694ed"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-10-11T13:28:44.997Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57694d0"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 4,
+    "comment": "Works well so far.",
+    "createdAt": {
+     "$date": "2026-10-05T17:35:03.641Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769074"
+    },
+    "customerName": "Hina Shah",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-04-05T22:59:32.258Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.009Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e98"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e76"
+  },
+  "name": "Painted teapot",
+  "description": "Glazed teapot with gold edges. Holds one litre.",
+  "price": 2300,
+  "discountPercent": 0,
+  "stock": 3,
+  "image": "/products/teapot.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 9,
+  "ratingSum": 28,
+  "ratingCount": 6,
+  "averageRating": 4.67,
+  "createdAt": {
+   "$date": "2026-01-26T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769609"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-11-21T17:49:22.640Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57695aa"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-11-11T04:52:38.274Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769471"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-09-20T18:16:37.655Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769330"
+    },
+    "customerName": "Hassan Javed",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-08-02T08:39:06.495Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769081"
+    },
+    "customerName": "Talha Saeed",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-04-07T04:31:40.797Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.016Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e99"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e76"
+  },
+  "name": "Bedside table lamp",
+  "description": "Metal and wood base with a cotton shade. Takes a standard E27 bulb.",
+  "price": 3900,
+  "oldPrice": 4900,
+  "discountPercent": 20,
+  "stock": 12,
+  "image": "/products/lamp.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 16,
+  "ratingSum": 12,
+  "ratingCount": 3,
+  "averageRating": 4,
+  "createdAt": {
+   "$date": "2026-02-10T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57695a9"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-11-11T07:22:13.695Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576958e"
+    },
+    "customerName": "Maryam Iqbal",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-11-05T16:24:30.689Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769196"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 3,
+    "comment": "It is fine for the price, nothing special.",
+    "createdAt": {
+     "$date": "2026-05-24T00:23:34.904Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.002Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e9c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e77"
+  },
+  "name": "Peshawari chappal",
+  "description": "Charsadda-style black leather chappal with a double-stitched sole. Sizes 7 to 11.",
+  "price": 3200,
+  "oldPrice": 3900,
+  "discountPercent": 17,
+  "stock": 26,
+  "image": "/products/chappal.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 23,
+  "ratingSum": 33,
+  "ratingCount": 8,
+  "averageRating": 4.13,
+  "createdAt": {
+   "$date": "2025-12-30T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576959f"
+    },
+    "customerName": "Zainab Hussain",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-11-09T15:20:58.090Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57693ed"
+    },
+    "customerName": "Ayesha Malik",
+    "rating": 4,
+    "comment": "Works well so far.",
+    "createdAt": {
+     "$date": "2026-09-01T12:41:49.812Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576928a"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 4,
+    "comment": "Works well so far.",
+    "createdAt": {
+     "$date": "2026-07-03T13:45:41.042Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769220"
+    },
+    "customerName": "Noor Fatima",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-06-17T06:29:44.582Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57691c8"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-06-01T15:01:34.283Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.025Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e9d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e77"
+  },
+  "name": "Embroidered khussa",
+  "description": "Leather khussa with bright thread embroidery and pompoms. Padded inner sole.",
+  "price": 2100,
+  "discountPercent": 0,
+  "stock": 19,
+  "image": "/products/khussa.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 18,
+  "ratingSum": 38,
+  "ratingCount": 8,
+  "averageRating": 4.75,
+  "createdAt": {
+   "$date": "2026-01-14T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769699"
+    },
+    "customerName": "Ayesha Malik",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-12-15T02:49:55.688Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769610"
+    },
+    "customerName": "Zainab Hussain",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-11-23T16:45:41.444Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57692d9"
+    },
+    "customerName": "Hassan Javed",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-07-17T01:47:51.897Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769211"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-06-12T13:00:06.163Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769152"
+    },
+    "customerName": "Bilal Raza",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-05-13T04:49:13.078Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.023Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e9e"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e78"
+  },
+  "name": "Leather wallet",
+  "description": "Two-tone bifold wallet with six card slots and a coin pocket.",
+  "price": 1250,
+  "oldPrice": 1800,
+  "discountPercent": 30,
+  "stock": 44,
+  "image": "/products/wallet.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 13,
+  "ratingSum": 25,
+  "ratingCount": 6,
+  "averageRating": 4.17,
+  "createdAt": {
+   "$date": "2026-01-29T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769442"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-09-14T08:13:58.758Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57693f9"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-09-03T06:12:42.856Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57693da"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 3,
+    "comment": "It is fine for the price, nothing special.",
+    "createdAt": {
+     "$date": "2026-08-29T16:14:27.498Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576921f"
+    },
+    "customerName": "Noor Fatima",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-06-15T09:34:51.427Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769151"
+    },
+    "customerName": "Bilal Raza",
+    "rating": 3,
+    "comment": "It is fine for the price, nothing special.",
+    "createdAt": {
+     "$date": "2026-05-13T15:24:44.458Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.019Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e9f"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e78"
+  },
+  "name": "Leather laptop bag",
+  "description": "Fits a 15-inch laptop. Brass zips and an adjustable shoulder strap.",
+  "price": 9600,
+  "oldPrice": 12500,
+  "discountPercent": 23,
+  "stock": 6,
+  "image": "/products/laptop-bag.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 17,
+  "ratingSum": 38,
+  "ratingCount": 8,
+  "averageRating": 4.75,
+  "createdAt": {
+   "$date": "2026-02-13T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57693ee"
+    },
+    "customerName": "Ayesha Malik",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-08-30T10:30:06.381Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57693d9"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-08-29T20:06:55.039Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769307"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-07-26T03:33:21.803Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57691be"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-05-30T19:12:38.164Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576919f"
+    },
+    "customerName": "Danish Qazi",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-05-27T13:18:01.732Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.022Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ea0"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e78"
+  },
+  "name": "Leather belt",
+  "description": "Textured black leather belt with a steel buckle, 35 mm wide.",
+  "price": 1450,
+  "discountPercent": 0,
+  "stock": 31,
+  "image": "/products/belt.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 6,
+  "ratingSum": 13,
+  "ratingCount": 3,
+  "averageRating": 4.33,
+  "createdAt": {
+   "$date": "2026-02-28T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57695a0"
+    },
+    "customerName": "Zainab Hussain",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-11-10T12:44:38.206Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769367"
+    },
+    "customerName": "Hassan Javed",
+    "rating": 4,
+    "comment": "Works well so far.",
+    "createdAt": {
+     "$date": "2026-08-09T23:43:35.575Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769013"
+    },
+    "customerName": "Ahmed Kamal",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-03-21T00:12:40.908Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.027Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ea3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e79"
+  },
+  "name": "Wireless earbuds",
+  "description": "Bluetooth earbuds with a charging case and 24 hours of battery in total.",
+  "price": 4500,
+  "oldPrice": 6900,
+  "discountPercent": 34,
+  "stock": 33,
+  "image": "/products/earbuds.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 20,
+  "ratingSum": 30,
+  "ratingCount": 7,
+  "averageRating": 4.29,
+  "createdAt": {
+   "$date": "2026-01-02T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57693cd"
+    },
+    "customerName": "Danish Qazi",
+    "rating": 4,
+    "comment": "Works well so far.",
+    "createdAt": {
+     "$date": "2026-08-26T18:08:59.171Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769250"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 4,
+    "comment": "Works well so far.",
+    "createdAt": {
+     "$date": "2026-06-23T08:19:36.410Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57691dc"
+    },
+    "customerName": "Zainab Hussain",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-06-03T09:34:51.328Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576918f"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-05-24T23:25:45.009Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57690ca"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 4,
+    "comment": "Works well so far.",
+    "createdAt": {
+     "$date": "2026-04-21T05:31:21.502Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.036Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ea4"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e79"
+  },
+  "name": "Power bank 20,000 mAh",
+  "description": "Four ports: two USB-A and two USB-C. LEDs show the remaining charge.",
+  "price": 5200,
+  "oldPrice": 6500,
+  "discountPercent": 19,
+  "stock": 21,
+  "image": "/products/powerbank.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 8,
+  "ratingSum": 15,
+  "ratingCount": 3,
+  "averageRating": 5,
+  "createdAt": {
+   "$date": "2026-01-17T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769415"
+    },
+    "customerName": "Bilal Raza",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-09-07T09:05:47.018Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769178"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-05-20T06:50:54.667Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769126"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-05-09T06:14:13.507Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.034Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ea5"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e79"
+  },
+  "name": "Gaming keyboard",
+  "description": "Full-size wired keyboard with backlit keys and a number pad.",
+  "price": 11900,
+  "discountPercent": 0,
+  "stock": 0,
+  "image": "/products/keyboard.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 11,
+  "ratingSum": 19,
+  "ratingCount": 4,
+  "averageRating": 4.75,
+  "createdAt": {
+   "$date": "2026-02-01T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769338"
+    },
+    "customerName": "Ahmed Kamal",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-08-02T04:04:13.982Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576918e"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-05-23T18:58:31.620Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769125"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-05-09T18:37:48.983Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5768f82"
+    },
+    "customerName": "Zainab Hussain",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-02-18T12:38:13.126Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.038Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ea6"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e79"
+  },
+  "name": "Wireless mouse",
+  "description": "Comfortable wireless mouse with a USB receiver and side buttons.",
+  "price": 1650,
+  "oldPrice": 2400,
+  "discountPercent": 31,
+  "stock": 52,
+  "image": "/products/mouse.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 7,
+  "ratingSum": 8,
+  "ratingCount": 2,
+  "averageRating": 4,
+  "createdAt": {
+   "$date": "2026-02-16T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769416"
+    },
+    "customerName": "Bilal Raza",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-09-08T16:25:46.466Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57692be"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-07-13T02:34:02.024Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.028Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ea7"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e79"
+  },
+  "name": "Bluetooth speaker",
+  "description": "Portable speaker with a light show and 10 hours of battery.",
+  "price": 3800,
+  "oldPrice": 5200,
+  "discountPercent": 26,
+  "stock": 18,
+  "image": "/products/speaker.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 11,
+  "ratingSum": 28,
+  "ratingCount": 6,
+  "averageRating": 4.67,
+  "createdAt": {
+   "$date": "2026-03-03T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769360"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-08-10T16:19:04.313Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576936b"
+    },
+    "customerName": "Hassan Javed",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-08-10T15:40:47.524Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57691b4"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-05-29T22:28:38.118Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57691ac"
+    },
+    "customerName": "Zainab Hussain",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-05-28T10:31:04.322Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769098"
+    },
+    "customerName": "Ayesha Malik",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-04-12T15:29:35.064Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.041Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ea8"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e79"
+  },
+  "name": "Brass table fan",
+  "description": "Restored vintage table fan with six brass blades. Tested and rewired.",
+  "price": 14500,
+  "discountPercent": 0,
+  "stock": 2,
+  "image": "/products/fan.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 7,
+  "ratingSum": 8,
+  "ratingCount": 2,
+  "averageRating": 4,
+  "createdAt": {
+   "$date": "2026-03-18T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769019"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-03-23T00:32:29.113Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5768faf"
+    },
+    "customerName": "Ayesha Malik",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-02-28T09:33:56.050Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.031Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eab"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7a"
+  },
+  "name": "Notebook set of 3",
+  "description": "Three pocket notebooks with patterned covers, 120 pages each.",
+  "price": 900,
+  "discountPercent": 0,
+  "stock": 60,
+  "image": "/products/notebook.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 22,
+  "ratingSum": 33,
+  "ratingCount": 8,
+  "averageRating": 4.13,
+  "createdAt": {
+   "$date": "2026-01-05T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57694a1"
+    },
+    "customerName": "Ahmed Kamal",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-09-29T08:36:21.346Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57692ea"
+    },
+    "customerName": "Bilal Raza",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-07-22T03:21:16.330Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769227"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-06-18T06:24:21.116Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57691e8"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-06-07T03:42:27.636Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57690dd"
+    },
+    "customerName": "Hina Shah",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-04-25T15:52:23.227Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.042Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eac"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7a"
+  },
+  "name": "Fountain pen",
+  "description": "Gold-tone medium nib with a refillable converter. Works with any bottled ink.",
+  "price": 1750,
+  "discountPercent": 0,
+  "stock": 22,
+  "image": "/products/pen.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 24,
+  "ratingSum": 28,
+  "ratingCount": 6,
+  "averageRating": 4.67,
+  "createdAt": {
+   "$date": "2026-01-20T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769265"
+    },
+    "customerName": "Bilal Raza",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-06-27T03:59:10.924Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769145"
+    },
+    "customerName": "Hina Shah",
+    "rating": 4,
+    "comment": "Works well so far.",
+    "createdAt": {
+     "$date": "2026-05-12T21:05:06.996Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57690ad"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-04-14T16:46:27.952Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769033"
+    },
+    "customerName": "Maryam Iqbal",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-03-28T14:14:38.827Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5768fe2"
+    },
+    "customerName": "Zainab Hussain",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-03-10T14:36:21.216Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.044Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ead"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7a"
+  },
+  "name": "Colour pencils, set of 12",
+  "description": "Twelve bright pencils with soft leads that do not break easily.",
+  "price": 650,
+  "oldPrice": 850,
+  "discountPercent": 23,
+  "stock": 75,
+  "image": "/products/pencils.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 19,
+  "ratingSum": 27,
+  "ratingCount": 6,
+  "averageRating": 4.5,
+  "createdAt": {
+   "$date": "2026-02-04T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57691fd"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-06-11T00:21:37.374Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769199"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-05-24T21:35:06.189Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57690d0"
+    },
+    "customerName": "Ayesha Malik",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-04-21T11:44:42.112Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769032"
+    },
+    "customerName": "Maryam Iqbal",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-03-27T15:31:43.459Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5768ff3"
+    },
+    "customerName": "Danish Qazi",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-03-16T02:55:19.246Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.049Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eae"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7b"
+  },
+  "name": "Wooden chess set",
+  "description": "Folding walnut and maple board with carved wooden pieces.",
+  "price": 8500,
+  "oldPrice": 9900,
+  "discountPercent": 14,
+  "stock": 7,
+  "image": "/products/chess.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 11,
+  "ratingSum": 10,
+  "ratingCount": 2,
+  "averageRating": 5,
+  "createdAt": {
+   "$date": "2026-02-19T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57695c4"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-11-14T23:00:13.287Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769114"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-05-04T12:48:36.899Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.046Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eb1"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7c"
+  },
+  "name": "Dried apricots, 500 g",
+  "description": "Sun-dried Hunza apricots with no added sugar.",
+  "price": 950,
+  "discountPercent": 0,
+  "stock": 90,
+  "image": "/products/apricots.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 21,
+  "ratingSum": 22,
+  "ratingCount": 5,
+  "averageRating": 4.4,
+  "createdAt": {
+   "$date": "2026-01-08T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576925d"
+    },
+    "customerName": "Danish Qazi",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-06-25T03:11:19.976Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576905f"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-04-04T08:55:08.772Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576903a"
+    },
+    "customerName": "Ahmed Kamal",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-03-28T05:49:00.548Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576902b"
+    },
+    "customerName": "Bilal Raza",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-03-26T04:05:34.540Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5768ed7"
+    },
+    "customerName": "Hina Shah",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-01-10T15:58:59.919Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.055Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eb2"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7c"
+  },
+  "name": "Almonds in shell, 1 kg",
+  "description": "Paper-shell almonds from this year's harvest.",
+  "price": 1900,
+  "oldPrice": 2300,
+  "discountPercent": 17,
+  "stock": 48,
+  "image": "/products/almonds.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 15,
+  "ratingSum": 32,
+  "ratingCount": 7,
+  "averageRating": 4.57,
+  "createdAt": {
+   "$date": "2026-01-23T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57694dc"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-10-07T23:00:44.898Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57693ea"
+    },
+    "customerName": "Ayesha Malik",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-08-31T00:31:19.270Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769230"
+    },
+    "customerName": "Ahmed Kamal",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-06-17T01:51:46.784Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576902c"
+    },
+    "customerName": "Bilal Raza",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-03-25T05:01:55.310Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576901f"
+    },
+    "customerName": "Noor Fatima",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-03-22T12:08:59.529Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.057Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eb3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7c"
+  },
+  "name": "Walnuts, 1 kg",
+  "description": "Whole walnuts with light, sweet kernels.",
+  "price": 1400,
+  "discountPercent": 0,
+  "stock": 55,
+  "image": "/products/walnuts.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 6,
+  "ratingSum": 15,
+  "ratingCount": 4,
+  "averageRating": 3.75,
+  "createdAt": {
+   "$date": "2026-02-07T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57694f1"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-10-11T07:10:05.800Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576940f"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-09-06T02:06:28.765Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769238"
+    },
+    "customerName": "Noor Fatima",
+    "rating": 3,
+    "comment": "It is fine for the price, nothing special.",
+    "createdAt": {
+     "$date": "2026-06-17T21:02:30.734Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769009"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-03-19T04:33:01.720Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.054Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eb4"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7c"
+  },
+  "name": "Mixed raisins, 500 g",
+  "description": "Golden and black raisins, washed and ready to eat.",
+  "price": 780,
+  "oldPrice": 950,
+  "discountPercent": 17,
+  "stock": 64,
+  "image": "/products/raisins.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 12,
+  "ratingSum": 19,
+  "ratingCount": 4,
+  "averageRating": 4.75,
+  "createdAt": {
+   "$date": "2026-02-22T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576935d"
+    },
+    "customerName": "Fatima Noor",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-08-09T22:20:16.882Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769008"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 4,
+    "comment": "Works well so far.",
+    "createdAt": {
+     "$date": "2026-03-20T03:17:08.894Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5768fb2"
+    },
+    "customerName": "Ayesha Malik",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-03-01T08:44:27.803Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5768ed1"
+    },
+    "customerName": "Hassan Javed",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-01-08T18:34:50.968Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.058Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eb5"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7c"
+  },
+  "name": "Mountain honey, 1 kg",
+  "description": "Raw wildflower honey in a glass jar.",
+  "price": 3200,
+  "discountPercent": 0,
+  "stock": 5,
+  "image": "/products/honey.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 8,
+  "ratingSum": 14,
+  "ratingCount": 3,
+  "averageRating": 4.67,
+  "createdAt": {
+   "$date": "2026-03-09T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769675"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-12-11T01:33:11.443Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57695b0"
+    },
+    "customerName": "Ahmed Kamal",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-11-10T18:54:49.858Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576904a"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-04-01T14:14:46.859Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.050Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eb6"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7c"
+  },
+  "name": "Sesame biscuits, 500 g",
+  "description": "Crisp home-style biscuits with sesame seeds.",
+  "price": 620,
+  "discountPercent": 0,
+  "stock": 40,
+  "image": "/products/biscuits.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 8,
+  "ratingSum": 3,
+  "ratingCount": 1,
+  "averageRating": 3,
+  "createdAt": {
+   "$date": "2026-03-24T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576964a"
+    },
+    "customerName": "Omer Farooq",
+    "rating": 3,
+    "comment": "It is fine for the price, nothing special.",
+    "createdAt": {
+     "$date": "2026-12-04T04:02:36.776Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.052Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eb9"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7d"
+  },
+  "name": "Cricket bat",
+  "description": "Full-size willow bat with a rubber grip. Knocked in and ready to play.",
+  "price": 12500,
+  "oldPrice": 15000,
+  "discountPercent": 16,
+  "stock": 14,
+  "image": "/products/cricket-bat.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 34,
+  "ratingSum": 44,
+  "ratingCount": 10,
+  "averageRating": 4.4,
+  "createdAt": {
+   "$date": "2026-01-11T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57695e2"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-11-16T23:35:44.675Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576950f"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-10-17T09:54:42.346Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769501"
+    },
+    "customerName": "Maryam Iqbal",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-10-13T17:40:40.115Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769310"
+    },
+    "customerName": "Noor Fatima",
+    "rating": 3,
+    "comment": "Average. The packaging was damaged.",
+    "createdAt": {
+     "$date": "2026-07-27T21:31:18.219Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c576903d"
+    },
+    "customerName": "Ahmed Kamal",
+    "rating": 4,
+    "comment": "Works well so far.",
+    "createdAt": {
+     "$date": "2026-03-27T14:02:40.078Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.063Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eba"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7d"
+  },
+  "name": "Leather cricket ball",
+  "description": "Hand-stitched red leather ball, 156 g.",
+  "price": 850,
+  "discountPercent": 0,
+  "stock": 70,
+  "image": "/products/cricket-ball.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 28,
+  "ratingSum": 24,
+  "ratingCount": 5,
+  "averageRating": 4.8,
+  "createdAt": {
+   "$date": "2026-01-26T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769515"
+    },
+    "customerName": "Iqra Aslam",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-10-15T14:05:00.281Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769425"
+    },
+    "customerName": "Usman Tariq",
+    "rating": 4,
+    "comment": "Good quality. Delivery took a day longer than expected.",
+    "createdAt": {
+     "$date": "2026-09-08T12:42:38.270Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769290"
+    },
+    "customerName": "Bilal Raza",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-07-04T17:54:34.581Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769055"
+    },
+    "customerName": "Noor Fatima",
+    "rating": 5,
+    "comment": "Exactly as shown, very happy with it.",
+    "createdAt": {
+     "$date": "2026-04-02T14:20:52.132Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5768eff"
+    },
+    "customerName": "Zainab Hussain",
+    "rating": 5,
+    "comment": "Excellent quality for the price.",
+    "createdAt": {
+     "$date": "2026-01-22T12:12:15.543Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.061Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ebb"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "category": {
+   "$oid": "6b29415156cf9875c5768e7d"
+  },
+  "name": "Football, size 5",
+  "description": "Hand-stitched match football with a butyl bladder.",
+  "price": 2700,
+  "oldPrice": 3300,
+  "discountPercent": 18,
+  "stock": 36,
+  "image": "/products/football.jpg",
+  "isActive": true,
+  "isListed": true,
+  "soldCount": 17,
+  "ratingSum": 22,
+  "ratingCount": 6,
+  "averageRating": 3.67,
+  "createdAt": {
+   "$date": "2026-02-10T15:10:08.841Z"
+  },
+  "recentReviews": [
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769495"
+    },
+    "customerName": "Bilal Raza",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-09-28T01:24:02.768Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769449"
+    },
+    "customerName": "Talha Saeed",
+    "rating": 5,
+    "comment": "Packed well and arrived quickly.",
+    "createdAt": {
+     "$date": "2026-09-13T08:29:05.824Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769437"
+    },
+    "customerName": "Sana Yousaf",
+    "rating": 3,
+    "comment": "It is fine for the price, nothing special.",
+    "createdAt": {
+     "$date": "2026-09-12T05:44:32.741Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c57692f8"
+    },
+    "customerName": "Ahmed Kamal",
+    "rating": 4,
+    "comment": "Nice product, the colour is a little darker than the picture.",
+    "createdAt": {
+     "$date": "2026-07-24T21:09:01.922Z"
+    }
+   },
+   {
+    "_id": {
+     "$oid": "6b29415156cf9875c5769054"
+    },
+    "customerName": "Noor Fatima",
+    "rating": 3,
+    "comment": "It is fine for the price, nothing special.",
+    "createdAt": {
+     "$date": "2026-04-01T02:52:36.454Z"
+    }
+   }
+  ],
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.060Z"
+  },
+  "__v": 0
+ }
+]

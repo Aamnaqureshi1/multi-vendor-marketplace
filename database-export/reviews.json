@@ -1,0 +1,5114 @@
+[
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ec9"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ead"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e71"
+  },
+  "customerName": "Ahmed Kamal",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-01-05T20:11:22.734Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-05T20:11:22.734Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ed1"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb4"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5e"
+  },
+  "customerName": "Hassan Javed",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-01-08T18:34:50.968Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-08T18:34:50.968Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ed7"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb1"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-01-10T15:58:59.919Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-10T15:58:59.919Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768edd"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-01-12T19:34:26.803Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-12T19:34:26.803Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ee4"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9e"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-01-15T23:53:25.971Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-15T23:53:25.971Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ee5"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-01-15T10:19:37.482Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-15T10:19:37.482Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eeb"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-01-18T01:04:36.662Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-18T01:04:36.662Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eec"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-01-18T06:51:19.135Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-18T06:51:19.135Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ef3"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-01-18T04:38:28.369Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-18T04:38:28.369Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ef7"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e91"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-01-20T06:51:50.674Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-20T06:51:50.674Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768efe"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb9"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-01-21T04:08:31.191Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-21T04:08:31.191Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eff"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eba"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-01-22T12:12:15.543Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-22T12:12:15.543Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f02"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e96"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-01-23T01:15:29.297Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-23T01:15:29.297Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f09"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb9"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-01-23T01:24:40.070Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-23T01:24:40.070Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f15"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e91"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "customerName": "Talha Saeed",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-01-24T12:15:50.884Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-24T12:15:50.884Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f20"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eac"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-01-28T15:29:47.299Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-28T15:29:47.299Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f24"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-01-29T16:03:23.046Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-29T16:03:23.046Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f2b"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5e"
+  },
+  "customerName": "Hassan Javed",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-01-31T19:00:07.632Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-31T19:00:07.632Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f2c"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5e"
+  },
+  "customerName": "Hassan Javed",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-01-30T06:23:00.965Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-30T06:23:00.965Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f2f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e93"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5e"
+  },
+  "customerName": "Hassan Javed",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-01-30T20:33:16.882Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-30T20:33:16.882Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f39"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e96"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-01-31T19:53:32.491Z"
+  },
+  "updatedAt": {
+   "$date": "2026-01-31T19:53:32.491Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f3f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e93"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-02-02T12:36:05.097Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-02T12:36:05.097Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f45"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e90"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "customerName": "Talha Saeed",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-02-04T12:50:51.377Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-04T12:50:51.377Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f50"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-02-09T13:42:17.351Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-09T13:42:17.351Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f5b"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-02-12T07:30:18.872Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-12T07:30:18.872Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f65"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-02-12T22:09:00.420Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-12T22:09:00.420Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f6b"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb2"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-02-15T02:24:32.734Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-15T02:24:32.734Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f71"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-02-17T10:53:07.422Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-17T10:53:07.422Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f78"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "customerName": "Talha Saeed",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-02-18T16:02:45.116Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-18T16:02:45.116Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f7c"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea7"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "customerName": "Talha Saeed",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-02-18T20:39:48.228Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-18T20:39:48.228Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f82"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea5"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-02-18T12:38:13.126Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-18T12:38:13.126Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f88"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-02-22T05:33:49.828Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-22T05:33:49.828Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f92"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb9"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-02-21T23:34:24.451Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-21T23:34:24.451Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768f9f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb2"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "customerName": "Talha Saeed",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-02-25T02:10:52.350Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-25T02:10:52.350Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768fa7"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-02-27T02:52:43.145Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-27T02:52:43.145Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768fa8"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-02-27T06:20:08.041Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-27T06:20:08.041Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768faf"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea8"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-02-28T09:33:56.050Z"
+  },
+  "updatedAt": {
+   "$date": "2026-02-28T09:33:56.050Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768fb2"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb4"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-03-01T08:44:27.803Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-01T08:44:27.803Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768fb8"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-03-01T17:51:44.088Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-01T17:51:44.088Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768fbf"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-03-03T06:18:33.223Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-03T06:18:33.223Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768fc2"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e92"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-03-04T23:05:47.337Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-04T23:05:47.337Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768fc3"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e91"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-03-03T17:23:58.200Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-03T17:23:58.200Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768fc9"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb9"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-03-04T01:43:30.965Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-04T01:43:30.965Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768fcf"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-03-06T12:08:25.166Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-06T12:08:25.166Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768fd5"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb9"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-03-09T07:18:26.325Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-09T07:18:26.325Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768fe1"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eab"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-03-10T08:22:16.604Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-10T08:22:16.604Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768fe2"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eac"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-03-10T14:36:21.216Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-10T14:36:21.216Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ff3"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ead"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e63"
+  },
+  "customerName": "Danish Qazi",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-03-16T02:55:19.246Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-16T02:55:19.246Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ffc"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-03-17T17:07:07.802Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-17T17:07:07.802Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769002"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ebb"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5e"
+  },
+  "customerName": "Hassan Javed",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-03-19T03:12:34.280Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-19T03:12:34.280Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769008"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb4"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-03-20T03:17:08.894Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-20T03:17:08.894Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769009"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-03-19T04:33:01.720Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-19T04:33:01.720Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769013"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea0"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e71"
+  },
+  "customerName": "Ahmed Kamal",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-03-21T00:12:40.908Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-21T00:12:40.908Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769019"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea8"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-03-23T00:32:29.113Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-23T00:32:29.113Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576901f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb2"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-03-22T12:08:59.529Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-22T12:08:59.529Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769025"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-03-23T11:26:14.215Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-23T11:26:14.215Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576902b"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb1"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-03-26T04:05:34.540Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-26T04:05:34.540Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576902c"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb2"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-03-25T05:01:55.310Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-25T05:01:55.310Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769032"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ead"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e60"
+  },
+  "customerName": "Maryam Iqbal",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-03-27T15:31:43.459Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-27T15:31:43.459Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769033"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eac"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e60"
+  },
+  "customerName": "Maryam Iqbal",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-03-28T14:14:38.827Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-28T14:14:38.827Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576903a"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb1"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e71"
+  },
+  "customerName": "Ahmed Kamal",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-03-28T05:49:00.548Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-28T05:49:00.548Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576903d"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb9"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e71"
+  },
+  "customerName": "Ahmed Kamal",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-03-27T14:02:40.078Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-27T14:02:40.078Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769043"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "customerName": "Talha Saeed",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-03-30T07:11:21.007Z"
+  },
+  "updatedAt": {
+   "$date": "2026-03-30T07:11:21.007Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576904a"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb5"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-04-01T14:14:46.859Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-01T14:14:46.859Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769054"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ebb"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-04-01T02:52:36.454Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-01T02:52:36.454Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769055"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eba"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-04-02T14:20:52.132Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-02T14:20:52.132Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576905f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb1"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-04-04T08:55:08.772Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-04T08:55:08.772Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576906e"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-04-06T08:28:43.600Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-06T08:28:43.600Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576906f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9f"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-04-05T22:11:16.040Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-05T22:11:16.040Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769073"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e98"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-04-04T03:28:19.556Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-04T03:28:19.556Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769074"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e97"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-04-05T22:59:32.258Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-05T22:59:32.258Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576907a"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eab"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-04-07T00:03:53.721Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-07T00:03:53.721Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769081"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e98"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "customerName": "Talha Saeed",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-04-07T04:31:40.797Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-07T04:31:40.797Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769084"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e93"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "customerName": "Talha Saeed",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-04-06T22:11:23.565Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-06T22:11:23.565Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769098"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea7"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-04-12T15:29:35.064Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-12T15:29:35.064Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690a3"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9f"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-04-14T23:39:23.324Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-14T23:39:23.324Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690ad"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eac"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-04-14T16:46:27.952Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-14T16:46:27.952Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690ae"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eab"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-04-16T00:52:31.113Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-16T00:52:31.113Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690bf"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e60"
+  },
+  "customerName": "Maryam Iqbal",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-04-18T23:09:42.469Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-18T23:09:42.469Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690ca"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-04-21T05:31:21.502Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-21T05:31:21.502Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690d0"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ead"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-04-21T11:44:42.112Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-21T11:44:42.112Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690d6"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e91"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-04-22T14:00:44.926Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-22T14:00:44.926Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690d7"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e90"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-04-22T09:51:57.590Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-22T09:51:57.590Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690dd"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eab"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-04-25T15:52:23.227Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-25T15:52:23.227Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690e9"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e91"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-04-26T18:58:23.410Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-26T18:58:23.410Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690f2"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e90"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-04-27T23:57:17.099Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-27T23:57:17.099Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690f3"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e91"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-04-28T18:08:44.870Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-28T18:08:44.870Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57690fa"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e63"
+  },
+  "customerName": "Danish Qazi",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-04-29T09:45:09.565Z"
+  },
+  "updatedAt": {
+   "$date": "2026-04-29T09:45:09.565Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576910e"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9f"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-05-03T09:54:14.082Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-03T09:54:14.082Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769114"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eae"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-05-04T12:48:36.899Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-04T12:48:36.899Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769125"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea5"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-05-09T18:37:48.983Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-09T18:37:48.983Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769126"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea4"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-05-09T06:14:13.507Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-09T06:14:13.507Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769139"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "customerName": "Talha Saeed",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-05-10T14:01:04.604Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-10T14:01:04.604Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769145"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eac"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-05-12T21:05:06.996Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-12T21:05:06.996Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769151"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9e"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-05-13T15:24:44.458Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-13T15:24:44.458Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769152"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-05-13T04:49:13.078Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-13T04:49:13.078Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576915e"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e63"
+  },
+  "customerName": "Danish Qazi",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-05-16T01:45:36.911Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-16T01:45:36.911Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576916c"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-05-19T06:11:40.111Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-19T06:11:40.111Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769170"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e91"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-05-18T01:48:18.541Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-18T01:48:18.541Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769171"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e93"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-05-18T23:31:36.205Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-18T23:31:36.205Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769178"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea4"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-05-20T06:50:54.667Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-20T06:50:54.667Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769180"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e90"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e63"
+  },
+  "customerName": "Danish Qazi",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-05-20T07:49:54.729Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-20T07:49:54.729Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576918e"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea5"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-05-23T18:58:31.620Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-23T18:58:31.620Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576918f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-05-24T23:25:45.009Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-24T23:25:45.009Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769196"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e99"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-05-24T00:23:34.904Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-24T00:23:34.904Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769199"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ead"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-05-24T21:35:06.189Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-24T21:35:06.189Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576919f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9f"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e63"
+  },
+  "customerName": "Danish Qazi",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-05-27T13:18:01.732Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-27T13:18:01.732Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691a5"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-05-26T12:36:05.240Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-26T12:36:05.240Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691a6"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-05-28T13:12:42.315Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-28T13:12:42.315Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691ac"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea7"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-05-28T10:31:04.322Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-28T10:31:04.322Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691b4"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea7"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-05-29T22:28:38.118Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-29T22:28:38.118Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691b7"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e90"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-05-29T23:36:07.929Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-29T23:36:07.929Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691be"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9f"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-05-30T19:12:38.164Z"
+  },
+  "updatedAt": {
+   "$date": "2026-05-30T19:12:38.164Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691c2"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e96"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-06-01T07:51:17.490Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-01T07:51:17.490Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691c8"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-06-01T15:01:34.283Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-01T15:01:34.283Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691dc"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-06-03T09:34:51.328Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-03T09:34:51.328Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691e2"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e96"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-06-05T04:04:15.170Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-05T04:04:15.170Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691e8"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eab"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-06-07T03:42:27.636Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-07T03:42:27.636Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691f2"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e90"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-06-08T10:47:02.440Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-08T10:47:02.440Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57691fd"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ead"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-06-11T00:21:37.374Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-11T00:21:37.374Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769211"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-06-12T13:00:06.163Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-12T13:00:06.163Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576921f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9e"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-06-15T09:34:51.427Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-15T09:34:51.427Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769220"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-06-17T06:29:44.582Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-17T06:29:44.582Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769227"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eab"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-06-18T06:24:21.116Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-18T06:24:21.116Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769230"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb2"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e71"
+  },
+  "customerName": "Ahmed Kamal",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-06-17T01:51:46.784Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-17T01:51:46.784Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769238"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-06-17T21:02:30.734Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-17T21:02:30.734Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769250"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-06-23T08:19:36.410Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-23T08:19:36.410Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576925d"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb1"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e63"
+  },
+  "customerName": "Danish Qazi",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-06-25T03:11:19.976Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-25T03:11:19.976Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769265"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eac"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-06-27T03:59:10.924Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-27T03:59:10.924Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769270"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-06-29T04:33:45.484Z"
+  },
+  "updatedAt": {
+   "$date": "2026-06-29T04:33:45.484Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769281"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e90"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e71"
+  },
+  "customerName": "Ahmed Kamal",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-07-03T09:04:01.972Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-03T09:04:01.972Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769284"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e71"
+  },
+  "customerName": "Ahmed Kamal",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-07-04T03:08:37.980Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-04T03:08:37.980Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576928a"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-07-03T13:45:41.042Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-03T13:45:41.042Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769290"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eba"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-07-04T17:54:34.581Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-04T17:54:34.581Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57692b8"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e93"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e63"
+  },
+  "customerName": "Danish Qazi",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-07-12T22:22:05.121Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-12T22:22:05.121Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57692be"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea6"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-07-13T02:34:02.024Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-13T02:34:02.024Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57692d9"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5e"
+  },
+  "customerName": "Hassan Javed",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-07-17T01:47:51.897Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-17T01:47:51.897Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57692ea"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eab"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-07-22T03:21:16.330Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-22T03:21:16.330Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57692f8"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ebb"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e71"
+  },
+  "customerName": "Ahmed Kamal",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-07-24T21:09:01.922Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-24T21:09:01.922Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769307"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9f"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-07-26T03:33:21.803Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-26T03:33:21.803Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769310"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb9"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-07-27T21:31:18.219Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-27T21:31:18.219Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576931f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e93"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-07-28T23:11:35.581Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-28T23:11:35.581Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576932a"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-08-01T06:14:27.799Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-01T06:14:27.799Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769330"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e98"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5e"
+  },
+  "customerName": "Hassan Javed",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-08-02T08:39:06.495Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-02T08:39:06.495Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769338"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea5"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e71"
+  },
+  "customerName": "Ahmed Kamal",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-08-02T04:04:13.982Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-02T04:04:13.982Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576935d"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb4"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-08-09T22:20:16.882Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-09T22:20:16.882Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769360"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea7"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-08-10T16:19:04.313Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-10T16:19:04.313Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769367"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea0"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5e"
+  },
+  "customerName": "Hassan Javed",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-08-09T23:43:35.575Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-09T23:43:35.575Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576936b"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea7"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5e"
+  },
+  "customerName": "Hassan Javed",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-08-10T15:40:47.524Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-10T15:40:47.524Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576937f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e92"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-08-13T15:53:20.830Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-13T15:53:20.830Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57693a6"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e96"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "customerName": "Talha Saeed",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-08-19T16:51:25.172Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-19T16:51:25.172Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57693cd"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e63"
+  },
+  "customerName": "Danish Qazi",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-08-26T18:08:59.171Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-26T18:08:59.171Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57693d9"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9f"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-08-29T20:06:55.039Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-29T20:06:55.039Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57693da"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9e"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-08-29T16:14:27.498Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-29T16:14:27.498Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57693e3"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e92"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-08-29T14:46:46.529Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-29T14:46:46.529Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57693ea"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb2"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-08-31T00:31:19.270Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-31T00:31:19.270Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57693ed"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-09-01T12:41:49.812Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-01T12:41:49.812Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57693ee"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9f"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-08-30T10:30:06.381Z"
+  },
+  "updatedAt": {
+   "$date": "2026-08-30T10:30:06.381Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57693f9"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9e"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-09-03T06:12:42.856Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-03T06:12:42.856Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769404"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-09-04T11:04:29.926Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-04T11:04:29.926Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576940f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-09-06T02:06:28.765Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-06T02:06:28.765Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769415"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea4"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-09-07T09:05:47.018Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-07T09:05:47.018Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769416"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea6"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-09-08T16:25:46.466Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-08T16:25:46.466Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769425"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eba"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-09-08T12:42:38.270Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-08T12:42:38.270Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769437"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ebb"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-09-12T05:44:32.741Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-12T05:44:32.741Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769442"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9e"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-09-14T08:13:58.758Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-14T08:13:58.758Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769449"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ebb"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "customerName": "Talha Saeed",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-09-13T08:29:05.824Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-13T08:29:05.824Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769454"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-09-16T17:53:40.644Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-16T17:53:40.644Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769462"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e93"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-09-19T12:37:10.571Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-19T12:37:10.571Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576946e"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-09-20T10:12:52.271Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-20T10:12:52.271Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769471"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e98"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-09-20T18:16:37.655Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-20T18:16:37.655Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769477"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e90"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-09-22T22:32:49.137Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-22T22:32:49.137Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576948b"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e90"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "customerName": "Usman Tariq",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-09-25T19:46:19.564Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-25T19:46:19.564Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769495"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ebb"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-09-28T01:24:02.768Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-28T01:24:02.768Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576949b"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-09-26T21:24:44.991Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-26T21:24:44.991Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57694a1"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eab"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e71"
+  },
+  "customerName": "Ahmed Kamal",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-09-29T08:36:21.346Z"
+  },
+  "updatedAt": {
+   "$date": "2026-09-29T08:36:21.346Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57694b5"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8b"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-10-02T12:31:40.795Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-02T12:31:40.795Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57694d0"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e97"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 4,
+  "comment": "Works well so far.",
+  "createdAt": {
+   "$date": "2026-10-05T17:35:03.641Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-05T17:35:03.641Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57694dc"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb2"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-10-07T23:00:44.898Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-07T23:00:44.898Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57694ed"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e97"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-10-11T13:28:44.997Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-11T13:28:44.997Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57694ee"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e96"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-10-12T14:12:13.352Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-12T14:12:13.352Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57694f1"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb3"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-10-11T07:10:05.800Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-11T07:10:05.800Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57694fb"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e93"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-10-14T01:44:23.711Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-14T01:44:23.711Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769501"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb9"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e60"
+  },
+  "customerName": "Maryam Iqbal",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-10-13T17:40:40.115Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-13T17:40:40.115Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576950f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb9"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-10-17T09:54:42.346Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-17T09:54:42.346Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769515"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eba"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-10-15T14:05:00.281Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-15T14:05:00.281Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576952a"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e96"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e63"
+  },
+  "customerName": "Danish Qazi",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-10-22T05:23:18.332Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-22T05:23:18.332Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769530"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e93"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-10-21T18:57:45.616Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-21T18:57:45.616Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769540"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e92"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-10-25T02:30:31.202Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-25T02:30:31.202Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576954b"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "customerName": "Talha Saeed",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-10-25T02:54:54.806Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-25T02:54:54.806Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769556"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-10-26T08:05:13.220Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-26T08:05:13.220Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769557"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-10-28T23:19:21.018Z"
+  },
+  "updatedAt": {
+   "$date": "2026-10-28T23:19:21.018Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576958e"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e99"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e60"
+  },
+  "customerName": "Maryam Iqbal",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-11-05T16:24:30.689Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-05T16:24:30.689Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576959f"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-11-09T15:20:58.090Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-09T15:20:58.090Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57695a0"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768ea0"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-11-10T12:44:38.206Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-10T12:44:38.206Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57695a9"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e99"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 4,
+  "comment": "Nice product, the colour is a little darker than the picture.",
+  "createdAt": {
+   "$date": "2026-11-11T07:22:13.695Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-11T07:22:13.695Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57695aa"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e98"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-11-11T04:52:38.274Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-11T04:52:38.274Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57695b0"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb5"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e71"
+  },
+  "customerName": "Ahmed Kamal",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-11-10T18:54:49.858Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-10T18:54:49.858Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57695c4"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eae"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "customerName": "Fatima Noor",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-11-14T23:00:13.287Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-14T23:00:13.287Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57695d3"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e90"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e60"
+  },
+  "customerName": "Maryam Iqbal",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-11-15T04:00:42.694Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-15T04:00:42.694Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57695e2"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb9"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-11-16T23:35:44.675Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-16T23:35:44.675Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57695f7"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e96"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "customerName": "Bilal Raza",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-11-22T10:11:37.459Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-22T10:11:37.459Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57695ff"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8c"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e63"
+  },
+  "customerName": "Danish Qazi",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-11-22T23:49:57.239Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-22T23:49:57.239Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769609"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e98"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "customerName": "Iqra Aslam",
+  "rating": 3,
+  "comment": "Average. The packaging was damaged.",
+  "createdAt": {
+   "$date": "2026-11-21T17:49:22.640Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-21T17:49:22.640Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769610"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "customerName": "Zainab Hussain",
+  "rating": 4,
+  "comment": "Good quality. Delivery took a day longer than expected.",
+  "createdAt": {
+   "$date": "2026-11-23T16:45:41.444Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-23T16:45:41.444Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576961b"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e93"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e60"
+  },
+  "customerName": "Maryam Iqbal",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-11-25T13:29:54.713Z"
+  },
+  "updatedAt": {
+   "$date": "2026-11-25T13:29:54.713Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c576964a"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb6"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "customerName": "Omer Farooq",
+  "rating": 3,
+  "comment": "It is fine for the price, nothing special.",
+  "createdAt": {
+   "$date": "2026-12-04T04:02:36.776Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-04T04:02:36.776Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769675"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768eb5"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 5,
+  "comment": "Exactly as shown, very happy with it.",
+  "createdAt": {
+   "$date": "2026-12-11T01:33:11.443Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-11T01:33:11.443Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769683"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e97"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "customerName": "Noor Fatima",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-12-13T23:14:02.099Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-13T23:14:02.099Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769693"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e8d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "customerName": "Sana Yousaf",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-12-15T05:56:33.797Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-15T05:56:33.797Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5769699"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e9d"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "customerName": "Ayesha Malik",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-12-15T02:49:55.688Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-15T02:49:55.688Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57696a5"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e93"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 5,
+  "comment": "Packed well and arrived quickly.",
+  "createdAt": {
+   "$date": "2026-12-20T00:35:51.458Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-20T00:35:51.458Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c57696a6"
+  },
+  "product": {
+   "$oid": "6b29415156cf9875c5768e91"
+  },
+  "seller": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "customer": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "customerName": "Hina Shah",
+  "rating": 5,
+  "comment": "Excellent quality for the price.",
+  "createdAt": {
+   "$date": "2026-12-19T14:33:30.665Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-19T14:33:30.665Z"
+  },
+  "__v": 0
+ }
+]

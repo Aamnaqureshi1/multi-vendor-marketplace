@@ -1,0 +1,23 @@
+{
+  "name": "galli-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-Vendor E-Commerce Marketplace using MongoDB (Advanced Database Systems semester project)",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "start": "npm run build -w client && npm start -w server",
+    "dev": "concurrently -n api,web \"npm run dev -w server\" \"npm run dev -w client\"",
+    "seed": "npm run seed -w server",
+    "export": "npm run export -w server",
+    "test": "npm test -w server"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

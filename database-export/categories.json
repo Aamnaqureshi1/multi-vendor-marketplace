@@ -1,0 +1,137 @@
+[
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e75"
+  },
+  "name": "Clothing",
+  "slug": "clothing",
+  "description": "Suits, kurtas, shawls and caps",
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.045Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.045Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e76"
+  },
+  "name": "Home decor",
+  "slug": "home-decor",
+  "description": "Pottery, quilts and lighting",
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e77"
+  },
+  "name": "Footwear",
+  "slug": "footwear",
+  "description": "Chappals and khussas",
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e78"
+  },
+  "name": "Bags and accessories",
+  "slug": "bags-and-accessories",
+  "description": "Wallets, belts, bags and bangles",
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e79"
+  },
+  "name": "Electronics",
+  "slug": "electronics",
+  "description": "Audio, charging and desk gear",
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e7a"
+  },
+  "name": "Books and stationery",
+  "slug": "books-and-stationery",
+  "description": "Notebooks, pens and pencils",
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e7b"
+  },
+  "name": "Toys and games",
+  "slug": "toys-and-games",
+  "description": "Games for the whole family",
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e7c"
+  },
+  "name": "Food",
+  "slug": "food",
+  "description": "Dry fruit, honey and biscuits",
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e7d"
+  },
+  "name": "Sports",
+  "slug": "sports",
+  "description": "Cricket and football",
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.046Z"
+  },
+  "__v": 0
+ }
+]

@@ -1,0 +1,707 @@
+[
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e51"
+  },
+  "name": "Marketplace Admin",
+  "email": "admin@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000001",
+  "role": "admin",
+  "isBlocked": false,
+  "addresses": [],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e52"
+  },
+  "name": "Ayesha Malik",
+  "email": "customer@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000002",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "House 14, Block C, Gulberg III",
+    "city": "Lahore",
+    "phone": "03000000100",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e53"
+    }
+   },
+   {
+    "label": "Office",
+    "line": "Office 3, Main Market",
+    "city": "Lahore",
+    "phone": "03000000100",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e54"
+    }
+   }
+  ],
+  "wishlist": [
+   {
+    "$oid": "6b29415156cf9875c5768e91"
+   },
+   {
+    "$oid": "6b29415156cf9875c5768ea7"
+   },
+   {
+    "$oid": "6b29415156cf9875c5768eae"
+   }
+  ],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.929Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e55"
+  },
+  "name": "Bilal Raza",
+  "email": "bilal@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000003",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "Flat 6, Street 21, G-11/2",
+    "city": "Islamabad",
+    "phone": "03000000101",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e56"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e57"
+  },
+  "name": "Fatima Noor",
+  "email": "fatima@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000004",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "A-52, Block 13, Gulshan-e-Iqbal",
+    "city": "Karachi",
+    "phone": "03000000102",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e58"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e59"
+  },
+  "name": "Usman Tariq",
+  "email": "usman@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000005",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "House 8, Lane 4, Chaklala Scheme 3",
+    "city": "Rawalpindi",
+    "phone": "03000000103",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e5a"
+    }
+   },
+   {
+    "label": "Office",
+    "line": "Office 6, Main Market",
+    "city": "Rawalpindi",
+    "phone": "03000000103",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e5b"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e5c"
+  },
+  "name": "Zainab Hussain",
+  "email": "zainab@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000006",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "27 Officers Colony, Bosan Road",
+    "city": "Multan",
+    "phone": "03000000104",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e5d"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e5e"
+  },
+  "name": "Hassan Javed",
+  "email": "hassan@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000007",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "House 90, D Ground, Peoples Colony",
+    "city": "Faisalabad",
+    "phone": "03000000105",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e5f"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e60"
+  },
+  "name": "Maryam Iqbal",
+  "email": "maryam@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000008",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "Street 5, Phase 3, Hayatabad",
+    "city": "Peshawar",
+    "phone": "03000000106",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e61"
+    }
+   },
+   {
+    "label": "Office",
+    "line": "Office 9, Main Market",
+    "city": "Peshawar",
+    "phone": "03000000106",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e62"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e63"
+  },
+  "name": "Danish Qazi",
+  "email": "danish@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000009",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "Bungalow 11, Latifabad Unit 7",
+    "city": "Hyderabad",
+    "phone": "03000000107",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e64"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e65"
+  },
+  "name": "Sana Yousaf",
+  "email": "sana@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000010",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "45 Model Town, Kashmir Road",
+    "city": "Sialkot",
+    "phone": "03000000108",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e66"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e67"
+  },
+  "name": "Omer Farooq",
+  "email": "omer@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000011",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "House 212, Block F, Johar Town",
+    "city": "Lahore",
+    "phone": "03000000109",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e68"
+    }
+   },
+   {
+    "label": "Office",
+    "line": "Office 12, Main Market",
+    "city": "Lahore",
+    "phone": "03000000109",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e69"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e6a"
+  },
+  "name": "Hina Shah",
+  "email": "hina@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000012",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "Flat 304, Clifton Block 5",
+    "city": "Karachi",
+    "phone": "03000000110",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e6b"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e6c"
+  },
+  "name": "Talha Saeed",
+  "email": "talha@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000013",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "House 17, Street 40, F-10/4",
+    "city": "Islamabad",
+    "phone": "03000000111",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e6d"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e6e"
+  },
+  "name": "Noor Fatima",
+  "email": "noor@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000014",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "House 6, Samungli Road",
+    "city": "Quetta",
+    "phone": "03000000112",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e6f"
+    }
+   },
+   {
+    "label": "Office",
+    "line": "Office 15, Main Market",
+    "city": "Quetta",
+    "phone": "03000000112",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e70"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e71"
+  },
+  "name": "Ahmed Kamal",
+  "email": "ahmed@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000015",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "House 73, PECHS Block 2",
+    "city": "Karachi",
+    "phone": "03000000113",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e72"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415056cf9875c5768e73"
+  },
+  "name": "Iqra Aslam",
+  "email": "iqra@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000016",
+  "role": "customer",
+  "isBlocked": false,
+  "addresses": [
+   {
+    "label": "Home",
+    "line": "19 Askari 10, Cantt",
+    "city": "Lahore",
+    "phone": "03000000114",
+    "_id": {
+     "$oid": "6b29415056cf9875c5768e74"
+    }
+   }
+  ],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e89"
+  },
+  "name": "Imran Sheikh",
+  "email": "seller@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000017",
+  "role": "seller",
+  "isBlocked": false,
+  "addresses": [],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e8e"
+  },
+  "name": "Shazia Soomro",
+  "email": "sindh-crafts@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000018",
+  "role": "seller",
+  "isBlocked": false,
+  "addresses": [],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e94"
+  },
+  "name": "Saima Ansari",
+  "email": "multan-blue-pottery@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000019",
+  "role": "seller",
+  "isBlocked": false,
+  "addresses": [],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e9a"
+  },
+  "name": "Yousaf Afridi",
+  "email": "chamra-house@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000020",
+  "role": "seller",
+  "isBlocked": false,
+  "addresses": [],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ea1"
+  },
+  "name": "Hamza Memon",
+  "email": "gadget-gali@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000021",
+  "role": "seller",
+  "isBlocked": false,
+  "addresses": [],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ea9"
+  },
+  "name": "Rabia Siddiqui",
+  "email": "kitab-ghar@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000022",
+  "role": "seller",
+  "isBlocked": false,
+  "addresses": [],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eaf"
+  },
+  "name": "Karim Baig",
+  "email": "hunza-dry-fruits@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000023",
+  "role": "seller",
+  "isBlocked": false,
+  "addresses": [],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eb7"
+  },
+  "name": "Adnan Butt",
+  "email": "sialkot-sports@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000024",
+  "role": "seller",
+  "isBlocked": false,
+  "addresses": [],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ebc"
+  },
+  "name": "Sher Alam",
+  "email": "swat-woollens@galli.test",
+  "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
+  "phone": "03000000025",
+  "role": "seller",
+  "isBlocked": false,
+  "addresses": [],
+  "wishlist": [],
+  "createdAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2025-12-06T15:10:08.841Z"
+  },
+  "__v": 0
+ }
+]

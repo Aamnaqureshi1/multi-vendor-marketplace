@@ -1,0 +1,244 @@
+[
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e7e"
+  },
+  "name": "Kashif Mehmood",
+  "phone": "03000000200",
+  "city": "Lahore",
+  "vehicleType": "bike",
+  "vehicleNumber": "LEB-4521",
+  "isActive": true,
+  "stats": {
+   "activeDeliveries": 2,
+   "completedDeliveries": 86
+  },
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.064Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.066Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e7f"
+  },
+  "name": "Naveed Akhtar",
+  "phone": "03000000201",
+  "city": "Islamabad",
+  "vehicleType": "bike",
+  "vehicleNumber": "RIL-7834",
+  "isActive": true,
+  "stats": {
+   "activeDeliveries": 1,
+   "completedDeliveries": 49
+  },
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.065Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.071Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e80"
+  },
+  "name": "Junaid Khan",
+  "phone": "03000000202",
+  "city": "Karachi",
+  "vehicleType": "van",
+  "vehicleNumber": "CX-2290",
+  "isActive": true,
+  "stats": {
+   "activeDeliveries": 0,
+   "completedDeliveries": 68
+  },
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.065Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.068Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e81"
+  },
+  "name": "Shahid Iqbal",
+  "phone": "03000000203",
+  "city": "Multan",
+  "vehicleType": "car",
+  "vehicleNumber": "MNA-1187",
+  "isActive": true,
+  "stats": {
+   "activeDeliveries": 0,
+   "completedDeliveries": 33
+  },
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.065Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.070Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e82"
+  },
+  "name": "Waqas Ali",
+  "phone": "03000000204",
+  "city": "Rawalpindi",
+  "vehicleType": "bike",
+  "vehicleNumber": "RIP-3365",
+  "isActive": true,
+  "stats": {
+   "activeDeliveries": 2,
+   "completedDeliveries": 35
+  },
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.065Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.069Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e83"
+  },
+  "name": "Asif Nawaz",
+  "phone": "03000000205",
+  "city": "Faisalabad",
+  "vehicleType": "bike",
+  "vehicleNumber": "FDK-6612",
+  "isActive": true,
+  "stats": {
+   "activeDeliveries": 0,
+   "completedDeliveries": 24
+  },
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.065Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.074Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e84"
+  },
+  "name": "Gul Zaman",
+  "phone": "03000000206",
+  "city": "Peshawar",
+  "vehicleType": "car",
+  "vehicleNumber": "PES-9043",
+  "isActive": true,
+  "stats": {
+   "activeDeliveries": 1,
+   "completedDeliveries": 13
+  },
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.065Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.075Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e85"
+  },
+  "name": "Rashid Solangi",
+  "phone": "03000000207",
+  "city": "Hyderabad",
+  "vehicleType": "bike",
+  "vehicleNumber": "HYD-2718",
+  "isActive": true,
+  "stats": {
+   "activeDeliveries": 0,
+   "completedDeliveries": 22
+  },
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.065Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.077Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e86"
+  },
+  "name": "Faisal Butt",
+  "phone": "03000000208",
+  "city": "Sialkot",
+  "vehicleType": "bike",
+  "vehicleNumber": "STK-5106",
+  "isActive": true,
+  "stats": {
+   "activeDeliveries": 1,
+   "completedDeliveries": 26
+  },
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.065Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.073Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e87"
+  },
+  "name": "Abdul Samad",
+  "phone": "03000000209",
+  "city": "Quetta",
+  "vehicleType": "van",
+  "vehicleNumber": "QTA-3349",
+  "isActive": true,
+  "stats": {
+   "activeDeliveries": 0,
+   "completedDeliveries": 21
+  },
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.065Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:10.079Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e88"
+  },
+  "name": "Imtiaz Hussain",
+  "phone": "03000000210",
+  "city": "Karachi",
+  "vehicleType": "bike",
+  "vehicleNumber": "KHI-8820",
+  "isActive": true,
+  "stats": {
+   "activeDeliveries": 0,
+   "completedDeliveries": 0
+  },
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.065Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.065Z"
+  },
+  "__v": 0
+ }
+]

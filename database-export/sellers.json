@@ -1,0 +1,290 @@
+[
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e8a"
+  },
+  "user": {
+   "$oid": "6b29415156cf9875c5768e89"
+  },
+  "storeName": "Noor Textiles",
+  "slug": "noor-textiles",
+  "description": "Stitched and unstitched clothing straight from Faisalabad.",
+  "city": "Faisalabad",
+  "color": "#C2185B",
+  "status": "approved",
+  "statusReason": "",
+  "commissionRate": 0.1,
+  "stats": {
+   "completedOrders": 81,
+   "productsSold": 141,
+   "totalRevenue": 699450,
+   "netEarnings": 629505,
+   "ratingSum": 156,
+   "ratingCount": 35,
+   "averageRating": 4.46
+  },
+  "createdAt": {
+   "$date": "2025-12-16T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.960Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e8f"
+  },
+  "user": {
+   "$oid": "6b29415156cf9875c5768e8e"
+  },
+  "storeName": "Sindh Crafts",
+  "slug": "sindh-crafts",
+  "description": "Ajrak, ralli and bangles from the craftspeople of Sindh.",
+  "city": "Hyderabad",
+  "color": "#8E2A2A",
+  "status": "approved",
+  "statusReason": "",
+  "commissionRate": 0.1,
+  "stats": {
+   "completedOrders": 47,
+   "productsSold": 82,
+   "totalRevenue": 255250,
+   "netEarnings": 229725,
+   "ratingSum": 144,
+   "ratingCount": 33,
+   "averageRating": 4.36
+  },
+  "createdAt": {
+   "$date": "2025-12-16T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.969Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e95"
+  },
+  "user": {
+   "$oid": "6b29415156cf9875c5768e94"
+  },
+  "storeName": "Multan Blue Pottery",
+  "slug": "multan-blue-pottery",
+  "description": "Hand-painted pottery for the table and the shelf.",
+  "city": "Multan",
+  "color": "#1F4E9E",
+  "status": "approved",
+  "statusReason": "",
+  "commissionRate": 0.1,
+  "stats": {
+   "completedOrders": 37,
+   "productsSold": 52,
+   "totalRevenue": 228000,
+   "netEarnings": 205200,
+   "ratingSum": 93,
+   "ratingCount": 21,
+   "averageRating": 4.43
+  },
+  "createdAt": {
+   "$date": "2025-12-16T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.971Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768e9b"
+  },
+  "user": {
+   "$oid": "6b29415156cf9875c5768e9a"
+  },
+  "storeName": "Chamra House",
+  "slug": "chamra-house",
+  "description": "Full-grain leather goods and chappals, stitched in Peshawar.",
+  "city": "Peshawar",
+  "color": "#8A4B12",
+  "status": "approved",
+  "statusReason": "",
+  "commissionRate": 0.1,
+  "stats": {
+   "completedOrders": 43,
+   "productsSold": 77,
+   "totalRevenue": 299550,
+   "netEarnings": 269595,
+   "ratingSum": 147,
+   "ratingCount": 33,
+   "averageRating": 4.45
+  },
+  "createdAt": {
+   "$date": "2025-12-16T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.974Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ea2"
+  },
+  "user": {
+   "$oid": "6b29415156cf9875c5768ea1"
+  },
+  "storeName": "Gadget Gali",
+  "slug": "gadget-gali",
+  "description": "Everyday electronics, checked before they leave the shop.",
+  "city": "Karachi",
+  "color": "#4A3A9E",
+  "status": "approved",
+  "statusReason": "",
+  "commissionRate": 0.1,
+  "stats": {
+   "completedOrders": 37,
+   "productsSold": 64,
+   "totalRevenue": 417350,
+   "netEarnings": 375615,
+   "ratingSum": 108,
+   "ratingCount": 24,
+   "averageRating": 4.5
+  },
+  "createdAt": {
+   "$date": "2025-12-16T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.975Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eaa"
+  },
+  "user": {
+   "$oid": "6b29415156cf9875c5768ea9"
+  },
+  "storeName": "Kitab Ghar",
+  "slug": "kitab-ghar",
+  "description": "Paper, pens and family games from a small Lahore shop.",
+  "city": "Lahore",
+  "color": "#2E6B34",
+  "status": "approved",
+  "statusReason": "",
+  "commissionRate": 0.1,
+  "stats": {
+   "completedOrders": 41,
+   "productsSold": 76,
+   "totalRevenue": 167650,
+   "netEarnings": 150885,
+   "ratingSum": 98,
+   "ratingCount": 22,
+   "averageRating": 4.45
+  },
+  "createdAt": {
+   "$date": "2025-12-16T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.979Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eb0"
+  },
+  "user": {
+   "$oid": "6b29415156cf9875c5768eaf"
+  },
+  "storeName": "Hunza Dry Fruits",
+  "slug": "hunza-dry-fruits",
+  "description": "Apricots, nuts and honey from the orchards of Hunza.",
+  "city": "Gilgit",
+  "color": "#B84A0C",
+  "status": "approved",
+  "statusReason": "",
+  "commissionRate": 0.1,
+  "stats": {
+   "completedOrders": 42,
+   "productsSold": 70,
+   "totalRevenue": 96770,
+   "netEarnings": 87093,
+   "ratingSum": 105,
+   "ratingCount": 24,
+   "averageRating": 4.38
+  },
+  "createdAt": {
+   "$date": "2025-12-16T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.981Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768eb8"
+  },
+  "user": {
+   "$oid": "6b29415156cf9875c5768eb7"
+  },
+  "storeName": "Sialkot Sports",
+  "slug": "sialkot-sports",
+  "description": "Sports goods from the city that makes them for the world.",
+  "city": "Sialkot",
+  "color": "#0B6E6E",
+  "status": "approved",
+  "statusReason": "",
+  "commissionRate": 0.1,
+  "stats": {
+   "completedOrders": 49,
+   "productsSold": 79,
+   "totalRevenue": 494700,
+   "netEarnings": 445230,
+   "ratingSum": 90,
+   "ratingCount": 21,
+   "averageRating": 4.29
+  },
+  "createdAt": {
+   "$date": "2025-12-16T15:10:08.841Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.984Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6b29415156cf9875c5768ebd"
+  },
+  "user": {
+   "$oid": "6b29415156cf9875c5768ebc"
+  },
+  "storeName": "Swat Woollens",
+  "slug": "swat-woollens",
+  "description": "Handwoven shawls and caps from Swat.",
+  "city": "Mingora",
+  "color": "#6B3FA0",
+  "status": "pending",
+  "statusReason": "",
+  "commissionRate": 0.1,
+  "stats": {
+   "completedOrders": 0,
+   "productsSold": 0,
+   "totalRevenue": 0,
+   "netEarnings": 0,
+   "ratingSum": 0,
+   "ratingCount": 0,
+   "averageRating": 0
+  },
+  "createdAt": {
+   "$date": "2026-12-21T15:10:09.175Z"
+  },
+  "updatedAt": {
+   "$date": "2026-12-21T15:10:09.175Z"
+  },
+  "__v": 0
+ }
+]
