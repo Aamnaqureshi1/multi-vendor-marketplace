@@ -17,9 +17,9 @@ Open http://localhost:4000. The first start downloads MongoDB, starts it as a re
 
 | Role | Email | Password |
 |---|---|---|
-| Customer | customer@galli.test | Demo@1234 |
-| Seller | seller@galli.test | Demo@1234 |
-| Admin | admin@galli.test | Demo@1234 |
+| Customer | customer@mart.test | Demo@1234 |
+| Seller | seller@mart.test | Demo@1234 |
+| Admin | admin@mart.test | Demo@1234 |
 
 Other commands:
 

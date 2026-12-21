@@ -50,7 +50,7 @@ before(async () => {
   server = app.listen(0); await new Promise((r) => server.once('listening', r));
   base = `http://127.0.0.1:${server.address().port}/api`;
   for (const [who, email] of Object.entries({ customer: 'customer', other: 'bilal', seller: 'seller', seller2: 'gadget-gali', pendingSeller: 'swat-woollens', admin: 'admin' })) {
-    tokens[who] = (await ok(null, 'POST', '/auth/login', { email: `${email}@galli.test`, password: 'Demo@1234' })).token;
+    tokens[who] = (await ok(null, 'POST', '/auth/login', { email: `${email}@mart.test`, password: 'Demo@1234' })).token;
   }
 });
 after(async () => { server?.close(); server?.closeAllConnections(); fakeStripe.close(); await mongoose.connection.dropDatabase(); await disconnect(); fs.rmSync(process.env.DATA_DIR, { recursive: true, force: true }); });
@@ -256,7 +256,7 @@ test('admin: approve and suspend a store, block a user, manage riders', async ()
   await ok('admin', 'POST', `/admin/sellers/${g._id}/status`, { status: 'suspended', reason: 'Test' });
   assert.equal((await ok(null, 'GET', '/products?store=gadget-gali')).total, 0);
   await ok('admin', 'POST', `/admin/sellers/${g._id}/status`, { status: 'approved' });
-  const u = await M.User.findOne({ email: 'bilal@galli.test' }).lean();
+  const u = await M.User.findOne({ email: 'bilal@mart.test' }).lean();
   await ok('admin', 'PATCH', `/admin/users/${u._id}`, { isBlocked: true });
   assert.equal((await call('other', 'GET', '/orders')).status, 401);
   const r = { name: 'New Rider', phone: '03005556667', city: 'Lahore', vehicleType: 'bike', vehicleNumber: 'lea-1' };

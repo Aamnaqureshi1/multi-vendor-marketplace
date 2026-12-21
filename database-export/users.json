@@ -4,7 +4,7 @@
    "$oid": "6b29415056cf9875c5768e51"
   },
   "name": "Marketplace Admin",
-  "email": "admin@galli.test",
+  "email": "admin@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000001",
   "role": "admin",
@@ -24,7 +24,7 @@
    "$oid": "6b29415056cf9875c5768e52"
   },
   "name": "Ayesha Malik",
-  "email": "customer@galli.test",
+  "email": "customer@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000002",
   "role": "customer",
@@ -73,7 +73,7 @@
    "$oid": "6b29415056cf9875c5768e55"
   },
   "name": "Bilal Raza",
-  "email": "bilal@galli.test",
+  "email": "bilal@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000003",
   "role": "customer",
@@ -103,7 +103,7 @@
    "$oid": "6b29415056cf9875c5768e57"
   },
   "name": "Fatima Noor",
-  "email": "fatima@galli.test",
+  "email": "fatima@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000004",
   "role": "customer",
@@ -133,7 +133,7 @@
    "$oid": "6b29415056cf9875c5768e59"
   },
   "name": "Usman Tariq",
-  "email": "usman@galli.test",
+  "email": "usman@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000005",
   "role": "customer",
@@ -172,7 +172,7 @@
    "$oid": "6b29415056cf9875c5768e5c"
   },
   "name": "Zainab Hussain",
-  "email": "zainab@galli.test",
+  "email": "zainab@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000006",
   "role": "customer",
@@ -202,7 +202,7 @@
    "$oid": "6b29415056cf9875c5768e5e"
   },
   "name": "Hassan Javed",
-  "email": "hassan@galli.test",
+  "email": "hassan@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000007",
   "role": "customer",
@@ -232,7 +232,7 @@
    "$oid": "6b29415056cf9875c5768e60"
   },
   "name": "Maryam Iqbal",
-  "email": "maryam@galli.test",
+  "email": "maryam@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000008",
   "role": "customer",
@@ -271,7 +271,7 @@
    "$oid": "6b29415056cf9875c5768e63"
   },
   "name": "Danish Qazi",
-  "email": "danish@galli.test",
+  "email": "danish@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000009",
   "role": "customer",
@@ -301,7 +301,7 @@
    "$oid": "6b29415056cf9875c5768e65"
   },
   "name": "Sana Yousaf",
-  "email": "sana@galli.test",
+  "email": "sana@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000010",
   "role": "customer",
@@ -331,7 +331,7 @@
    "$oid": "6b29415056cf9875c5768e67"
   },
   "name": "Omer Farooq",
-  "email": "omer@galli.test",
+  "email": "omer@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000011",
   "role": "customer",
@@ -370,7 +370,7 @@
    "$oid": "6b29415056cf9875c5768e6a"
   },
   "name": "Hina Shah",
-  "email": "hina@galli.test",
+  "email": "hina@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000012",
   "role": "customer",
@@ -400,7 +400,7 @@
    "$oid": "6b29415056cf9875c5768e6c"
   },
   "name": "Talha Saeed",
-  "email": "talha@galli.test",
+  "email": "talha@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000013",
   "role": "customer",
@@ -430,7 +430,7 @@
    "$oid": "6b29415056cf9875c5768e6e"
   },
   "name": "Noor Fatima",
-  "email": "noor@galli.test",
+  "email": "noor@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000014",
   "role": "customer",
@@ -469,7 +469,7 @@
    "$oid": "6b29415056cf9875c5768e71"
   },
   "name": "Ahmed Kamal",
-  "email": "ahmed@galli.test",
+  "email": "ahmed@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000015",
   "role": "customer",
@@ -499,7 +499,7 @@
    "$oid": "6b29415056cf9875c5768e73"
   },
   "name": "Iqra Aslam",
-  "email": "iqra@galli.test",
+  "email": "iqra@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000016",
   "role": "customer",
@@ -529,7 +529,7 @@
    "$oid": "6b29415156cf9875c5768e89"
   },
   "name": "Imran Sheikh",
-  "email": "seller@galli.test",
+  "email": "seller@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000017",
   "role": "seller",
@@ -549,7 +549,7 @@
    "$oid": "6b29415156cf9875c5768e8e"
   },
   "name": "Shazia Soomro",
-  "email": "sindh-crafts@galli.test",
+  "email": "sindh-crafts@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000018",
   "role": "seller",
@@ -569,7 +569,7 @@
    "$oid": "6b29415156cf9875c5768e94"
   },
   "name": "Saima Ansari",
-  "email": "multan-blue-pottery@galli.test",
+  "email": "multan-blue-pottery@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000019",
   "role": "seller",
@@ -589,7 +589,7 @@
    "$oid": "6b29415156cf9875c5768e9a"
   },
   "name": "Yousaf Afridi",
-  "email": "chamra-house@galli.test",
+  "email": "chamra-house@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000020",
   "role": "seller",
@@ -609,7 +609,7 @@
    "$oid": "6b29415156cf9875c5768ea1"
   },
   "name": "Hamza Memon",
-  "email": "gadget-gali@galli.test",
+  "email": "gadget-gali@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000021",
   "role": "seller",
@@ -629,7 +629,7 @@
    "$oid": "6b29415156cf9875c5768ea9"
   },
   "name": "Rabia Siddiqui",
-  "email": "kitab-ghar@galli.test",
+  "email": "kitab-ghar@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000022",
   "role": "seller",
@@ -649,7 +649,7 @@
    "$oid": "6b29415156cf9875c5768eaf"
   },
   "name": "Karim Baig",
-  "email": "hunza-dry-fruits@galli.test",
+  "email": "hunza-dry-fruits@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000023",
   "role": "seller",
@@ -669,7 +669,7 @@
    "$oid": "6b29415156cf9875c5768eb7"
   },
   "name": "Adnan Butt",
-  "email": "sialkot-sports@galli.test",
+  "email": "sialkot-sports@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000024",
   "role": "seller",
@@ -689,7 +689,7 @@
    "$oid": "6b29415156cf9875c5768ebc"
   },
   "name": "Sher Alam",
-  "email": "swat-woollens@galli.test",
+  "email": "swat-woollens@mart.test",
   "passwordHash": "$2b$10$SWg0oNIZs36FiSH2C/R0gul/Erj5wnUWUxGLuTD80nQjGE9qJjgLq",
   "phone": "03000000025",
   "role": "seller",

@@ -81,19 +81,19 @@ export async function seed() {
   let n = 0;
   const user = (name, email, role, addresses = []) => ({ name, email, role, passwordHash, phone: `0300000${String(++n).padStart(4, '0')}`, addresses, createdAt: new Date(now - 380 * DAY) });
 
-  await User.create(user('Marketplace Admin', 'admin@galli.test', 'admin'));
-  const customers = await User.create(CUSTOMERS.map(([name, city, line], i) => user(name, i ? `${slugify(name.split(' ')[0])}@galli.test` : 'customer@galli.test', 'customer', [{ label: 'Home', line, city, phone: `0300000${String(100 + i).padStart(4, '0')}` }, ...(i % 3 ? [] : [{ label: 'Office', line: `Office ${i + 3}, Main Market`, city, phone: `0300000${String(100 + i).padStart(4, '0')}` }])])));
+  await User.create(user('Marketplace Admin', 'admin@mart.test', 'admin'));
+  const customers = await User.create(CUSTOMERS.map(([name, city, line], i) => user(name, i ? `${slugify(name.split(' ')[0])}@mart.test` : 'customer@mart.test', 'customer', [{ label: 'Home', line, city, phone: `0300000${String(100 + i).padStart(4, '0')}` }, ...(i % 3 ? [] : [{ label: 'Office', line: `Office ${i + 3}, Main Market`, city, phone: `0300000${String(100 + i).padStart(4, '0')}` }])])));
   const categories = new Map((await Category.create(Object.entries(CATEGORIES).map(([name, description]) => ({ name, description, slug: slugify(name) })))).map((c) => [c.name, c._id]));
   const riders = await Rider.create(RIDERS.map(([name, city, vehicleType, vehicleNumber], i) => ({ name, city, vehicleType, vehicleNumber, phone: `0300000${String(200 + i).padStart(4, '0')}` })));
 
   const shops = [];
   for (const [i, [storeName, owner, city, color, description, items]] of STORES.entries()) {
-    const u = await User.create(user(owner, i ? `${slugify(storeName)}@galli.test` : 'seller@galli.test', 'seller'));
+    const u = await User.create(user(owner, i ? `${slugify(storeName)}@mart.test` : 'seller@mart.test', 'seller'));
     const seller = await Seller.create({ user: u._id, storeName, slug: slugify(storeName), city, color, description, status: 'approved', commissionRate: config.commissionRate, createdAt: new Date(now - 370 * DAY) });
     const products = await Product.create(items.map(([name, category, price, stock, image, text], k) => ({ seller: seller._id, category: categories.get(category), name, price, ...(OFFERS[image] && { oldPrice: OFFERS[image], discountPercent: discountOf(price, OFFERS[image]) }), stock, description: text, image: `/products/${image}.jpg`, createdAt: new Date(now - (365 - k * 15 - i * 3) * DAY) })));
     shops.push({ seller, products });
   }
-  const waiting = await User.create(user('Sher Alam', 'swat-woollens@galli.test', 'seller'));
+  const waiting = await User.create(user('Sher Alam', 'swat-woollens@mart.test', 'seller'));
   await Seller.create({ user: waiting._id, storeName: 'Swat Woollens', slug: 'swat-woollens', city: 'Mingora', color: '#6B3FA0', description: 'Handwoven shawls and caps from Swat.', status: 'pending', commissionRate: config.commissionRate });
 
   // ---------- 12 months of orders ----------
@@ -171,7 +171,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const { connect, disconnect } = await import('./db.js');
   try {
     await connect();
-    if (await User.exists({ email: { $not: /@galli\.test$/ } }) && !process.argv.includes('--force')) {
+    if (await User.exists({ email: { $not: /@mart\.test$/ } }) && !process.argv.includes('--force')) {
       throw new Error('This database has accounts that are not sample data. To delete everything anyway: npm run seed -- --force');
     }
     for (const m of ALL_MODELS) await m.deleteMany({});
