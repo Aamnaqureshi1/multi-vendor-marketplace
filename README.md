@@ -36,8 +36,8 @@ Other commands:
 
 | Role | Pages |
 |---|---|
-| Everyone | Home, offers, categories, search and filters, product, shop, login, sign up |
-| Customer | Dashboard, orders, order tracking with rider, payments, wishlist, reviews, account and addresses, cart, checkout, payment page |
+| Everyone | Home, offers, categories, search and filters, product, shop, cart (kept in the browser until the visitor has an account), login, sign up |
+| Customer | Dashboard, orders, order tracking with rider, payments, wishlist, reviews, account and addresses, cart, checkout, payment page. A visitor who checks out is sent to sign up, or to log in if the browser has had an account before; the cart moves into the account. |
 | Seller | Dashboard with reports, orders, products and discounts, reviews, transactions, store profile |
 | Admin | Dashboard with reports, users and store approval, orders, riders, transactions, products, categories, reviews, database |
 

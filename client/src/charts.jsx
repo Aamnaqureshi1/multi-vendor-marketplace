@@ -5,17 +5,17 @@ import { Download } from 'lucide-react';
 import { count, download, Empty, plural, rs, Table, words } from './ui.jsx';
 
 Chart.register(BarElement, CategoryScale, LinearScale, Tooltip);
-Chart.defaults.font.family = 'Mukta, sans-serif';
+Chart.defaults.font.family = "'Segoe UI', system-ui, -apple-system, Roboto, sans-serif";
 Chart.defaults.font.size = 13;
-Chart.defaults.color = '#4A5672';
+Chart.defaults.color = '#64748B';
 const short = (n) => (n >= 1e6 ? `${+(n / 1e6).toFixed(1)}M` : n >= 1000 ? `${+(n / 1000).toFixed(1)}k` : n);
 
 // One measure, one colour. The same numbers are always available as a table.
 function BarChart({ title, labels, values, money = true, sideways = false, column }) {
   const [table, setTable] = useState(false);
   const show = money ? rs : count;
-  const value = { beginAtZero: true, border: { display: false }, grid: { color: '#E3E8F0' }, ticks: { callback: short, maxTicksLimit: 5, precision: 0 } };
-  const name = { grid: { display: false }, border: { color: '#C5CEDD' }, ticks: { autoSkip: false, maxRotation: 0 } };
+  const value = { beginAtZero: true, border: { display: false }, grid: { color: '#EEF2F7' }, ticks: { callback: short, maxTicksLimit: 5, precision: 0 } };
+  const name = { grid: { display: false }, border: { color: '#CBD5E1' }, ticks: { autoSkip: false, maxRotation: 0 } };
   return (
     <section className="panel">
       <div className="panel-head"><h2>{title}</h2>{labels.length > 0 && <button className="link" onClick={() => setTable(!table)}>{table ? 'Show chart' : 'Show table'}</button>}</div>
@@ -23,7 +23,7 @@ function BarChart({ title, labels, values, money = true, sideways = false, colum
         ? <Table head={[column, money ? '#Revenue' : '#Count']}>{labels.map((l, i) => <tr key={l}><td>{l}</td><td className="num">{show(values[i])}</td></tr>)}</Table>
         : <div className="chart" style={{ height: sideways ? Math.max(130, labels.length * 38 + 34) : 260 }}>
           <Bar role="img" aria-label={`${title}. ${labels.map((l, i) => `${l}: ${show(values[i])}`).join(', ')}`}
-            data={{ labels, datasets: [{ data: values, backgroundColor: '#0B6E6E', hoverBackgroundColor: '#084F4F', borderRadius: 4, maxBarThickness: 26 }] }}
+            data={{ labels, datasets: [{ data: values, backgroundColor: '#2563EB', hoverBackgroundColor: '#1D4ED8', borderRadius: 4, maxBarThickness: 26 }] }}
             options={{ maintainAspectRatio: false, animation: false, indexAxis: sideways ? 'y' : 'x', scales: sideways ? { x: value, y: name } : { x: name, y: value },
               interaction: { mode: 'index', intersect: false, axis: sideways ? 'y' : 'x' },
               plugins: { legend: { display: false }, tooltip: { displayColors: false, callbacks: { label: (c) => show(c.raw) } } } }} />

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { CreditCard, HandCoins, Star, Trash2 } from 'lucide-react';
-import { api, useAction, useLoad, useSession } from '../session.jsx';
+import { api, authPath, guestCart, useAction, useLoad, useSession } from '../session.jsx';
 import { day, Empty, Field, formData, ItemLines, Load, METHODS, moment, Pages, Picture, plural, RiderCard, rs, Stars, Status, Table, Track, words } from '../ui.jsx';
 import { ProductCard, Quantity } from './shop.jsx';
 import { Stat } from '../charts.jsx';
@@ -12,21 +12,58 @@ const Totals = ({ t, stores }) => <dl className="totals"><div><dt>Items</dt><dd>
 // The practice gateway is a page of this site; Stripe is another site.
 const openPayment = (url, go) => (url.startsWith('/') ? go(url) : window.location.assign(url));
 
+// The cart page itself, shared by customers and visitors.
+function CartView({ cart, busy, onSet, onCheckout, note }) {
+  const { config } = useSession();
+  if (!cart.items.length) return <Empty to="/products" action="Browse products">Your cart is empty.</Empty>;
+  return (
+    <div className="split"><div>{byStore(cart.items).map((g) => (
+      <section className="panel" key={g.seller._id}><h2 className="from"><small>Package from</small>{g.seller.storeName}</h2>
+        <ul className="cart">{g.items.map(({ product: p, quantity, lineTotal, problem }) => <li key={p._id}><Picture src={p.image} /><div><Link to={`/products/${p._id}`}>{p.name}</Link><small>{rs(p.price)} each</small>{problem && <span className="sold-out">{problem}</span>}</div><Quantity value={quantity} max={Math.min(p.stock, 99)} busy={busy} onChange={(q) => onSet(p._id, q)} /><b>{rs(lineTotal)}</b><button className="icon-btn" disabled={busy} onClick={() => onSet(p._id, 0)} aria-label={`Remove ${p.name}`}><Trash2 size={18} /></button></li>)}</ul></section>))}</div>
+      <aside className="panel summary"><h2>Order summary</h2><Totals t={sums(cart, config.deliveryFee)} stores={byStore(cart.items).length} />
+        {cart.items.some((i) => i.problem) ? <p className="sold-out">Fix the marked products to continue.</p> : <button className="btn big block" onClick={onCheckout}>Proceed to checkout</button>}
+        {note && <p className="muted small-note">{note}</p>}</aside></div>
+  );
+}
+
 export function CartPage() {
   const { config, setCartCount } = useSession();
   const first = useLoad('/cart');
   const [cart, setCart] = useState(null);
   const [run, busy] = useAction();
+  const go = useNavigate();
   useEffect(() => { if (first.data) { setCart(first.data); setCartCount(first.data.count); } }, [first.data, setCartCount]);
   const set = (id, quantity) => run(async () => { const c = await api(`/cart/${id}`, { method: 'PUT', body: { quantity } }); setCart(c); setCartCount(c.count); });
   return (
-    <div className="wrap page"><h1>Your cart</h1>
-      <Load of={{ ...first, data: cart && config }}>{() => !cart.items.length ? <Empty to="/products" action="Browse products">Your cart is empty.</Empty> : (
-        <div className="split"><div>{byStore(cart.items).map((g) => (
-          <section className="panel" key={g.seller._id}><h2>{g.seller.storeName}</h2>
-            <ul className="cart">{g.items.map(({ product: p, quantity, lineTotal, problem }) => <li key={p._id}><Picture src={p.image} /><div><Link to={`/products/${p._id}`}>{p.name}</Link><small>{rs(p.price)} each</small>{problem && <span className="sold-out">{problem}</span>}</div><Quantity value={quantity} max={Math.min(p.stock, 99)} busy={busy} onChange={(q) => set(p._id, q)} /><b>{rs(lineTotal)}</b><button className="icon-btn" disabled={busy} onClick={() => set(p._id, 0)} aria-label={`Remove ${p.name}`}><Trash2 size={18} /></button></li>)}</ul></section>))}</div>
-          <aside className="panel"><h2>Summary</h2><Totals t={sums(cart, config.deliveryFee)} stores={byStore(cart.items).length} />
-            {cart.items.some((i) => i.problem) ? <p className="sold-out">Fix the marked products to continue.</p> : <Link className="btn big" to="/checkout">Go to checkout</Link>}</aside></div>)}</Load>
+    <div className="wrap page"><h1>Shopping cart</h1>
+      <Load of={{ ...first, data: cart && config }}>{() => <CartView cart={cart} busy={busy} onSet={set} onCheckout={() => go('/checkout')} />}</Load>
+    </div>
+  );
+}
+
+// A visitor's cart: kept in the browser, priced with the live product data.
+export function GuestCart() {
+  const { config, setCartCount } = useSession();
+  const [products, setProducts] = useState(null);
+  const [items, setItems] = useState(guestCart.items);
+  const go = useNavigate();
+  useEffect(() => {
+    Promise.all(guestCart.items().map((i) => api(`/products/${i.id}`).catch(() => null)))
+      .then((list) => setProducts(new Map(list.filter(Boolean).map((p) => [p._id, p]))));
+  }, []);
+  const set = (id, quantity) => {
+    const next = quantity ? items.map((i) => (i.id === id ? { id, quantity } : i)) : items.filter((i) => i.id !== id);
+    guestCart.save(next); setItems(next); setCartCount(guestCart.count());
+  };
+  const cart = products && {
+    items: items.filter((i) => products.has(i.id)).map(({ id, quantity }) => {
+      const p = products.get(id);
+      return { product: p, quantity, lineTotal: p.price * quantity, problem: p.stock < quantity ? (p.stock ? `Only ${p.stock} left` : 'Out of stock') : null };
+    }),
+  };
+  return (
+    <div className="wrap page"><h1>Shopping cart</h1>
+      <Load of={{ data: cart && config && cart }}>{(c) => <CartView cart={c} onSet={set} onCheckout={() => go(authPath('/checkout'))} note="You create an account or log in on the next step. Your cart is kept." />}</Load>
     </div>
   );
 }

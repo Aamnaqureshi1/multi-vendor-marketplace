@@ -8,8 +8,6 @@
     "build": "vite build"
   },
   "dependencies": {
-    "@fontsource/baloo-2": "^5.3.1",
-    "@fontsource/mukta": "^5.3.1",
     "chart.js": "^4.6.3",
     "lucide-react": "^1.94.0",
     "react": "^19.3.1",

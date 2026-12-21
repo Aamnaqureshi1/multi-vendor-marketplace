@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import credits from '../photo-credits.json';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { Heart, MapPin, Minus, Plus, Trash2 } from 'lucide-react';
-import { api, useAction, useLoad, useSession } from '../session.jsx';
+import { ArrowRight, Banknote, Heart, MapPin, Minus, Plus, ShieldCheck, Store, Trash2, Truck } from 'lucide-react';
+import { api, authPath, guestCart, useAction, useLoad, useSession } from '../session.jsx';
 import { day, Empty, Field, formData, Load, Pages, Picture, plural, rs, Stars, useFilters } from '../ui.jsx';
 
 export function HeartButton({ id, name, onChange, text }) {
@@ -11,18 +11,18 @@ export function HeartButton({ id, name, onChange, text }) {
   const go = useNavigate();
   if (user && user.role !== 'customer') return null;
   const saved = Boolean(user?.wishlist?.includes(id));
-  const toggle = () => (user ? run(async () => { const wishlist = await api(`/wishlist/${id}`, { method: 'PUT', body: { saved: !saved } }); setUser((u) => ({ ...u, wishlist })); onChange?.(); }, saved ? 'Removed from wishlist' : 'Added to wishlist') : go(`/login?next=/products/${id}`));
-  return <button type="button" className={text ? 'btn quiet big' : 'heart'} aria-pressed={saved} aria-label={`Wishlist: ${name}`} disabled={busy} onClick={toggle}><Heart size={20} fill={saved ? '#C2185B' : 'none'} color={saved ? '#C2185B' : 'currentColor'} aria-hidden />{text && (saved ? 'In wishlist' : 'Wishlist')}</button>;
+  const toggle = () => (user ? run(async () => { const wishlist = await api(`/wishlist/${id}`, { method: 'PUT', body: { saved: !saved } }); setUser((u) => ({ ...u, wishlist })); onChange?.(); }, saved ? 'Removed from wishlist' : 'Added to wishlist') : go(authPath(`/products/${id}`)));
+  return <button type="button" className={text ? 'btn quiet big' : 'heart'} aria-pressed={saved} aria-label={`Wishlist: ${name}`} disabled={busy} onClick={toggle}><Heart size={18} fill={saved ? 'currentColor' : 'none'} aria-hidden />{text && (saved ? 'In wishlist' : 'Add to wishlist')}</button>;
 }
 
 export function ProductCard({ p, onChange }) {
   return (
     <article className="card">
       <Link to={`/products/${p._id}`} className="product">
-        <Picture src={p.image} alt="" />
+        <span className="pic"><Picture src={p.image} alt="" />{p.discountPercent > 0 && <span className="badge">-{p.discountPercent}%</span>}</span>
+        <span className="by">{p.seller.storeName}</span>
         <h3>{p.name}</h3>
-        <span className="by"><i style={{ background: p.seller.color }} />{p.seller.storeName}</span>
-        <div className="price-line"><b>{rs(p.price)}</b>{p.discountPercent > 0 && <><s>{rs(p.oldPrice)}</s><em>-{p.discountPercent}%</em></>}</div>
+        <div className="price-line"><b>{rs(p.price)}</b>{p.discountPercent > 0 && <s>{rs(p.oldPrice)}</s>}</div>
         <div className="product-foot">{p.stock === 0 ? <span className="sold-out">Sold out</span> : <Stars value={p.averageRating} total={p.ratingCount} />}{p.soldCount > 0 && <small>{p.soldCount} sold</small>}</div>
       </Link>
       <HeartButton id={p._id} name={p.name} onChange={onChange} />
@@ -30,34 +30,47 @@ export function ProductCard({ p, onChange }) {
   );
 }
 
-function Shopfront({ s }) {
+function StoreCard({ s }) {
   return (
-    <Link to={`/stores/${s.slug}`} className="front" style={{ '--c': s.color }}>
-      <span className="sign">{s.storeName}</span>
-      <span className="awning" aria-hidden />
-      <span className="window">{s.products.map((p) => <Picture key={p._id} src={p.image} alt="" />)}</span>
-      <span className="step"><span><MapPin size={14} aria-hidden />{s.city}</span><span>{plural(s.productCount, 'product')}</span></span>
+    <Link to={`/stores/${s.slug}`} className="store-card">
+      <span className="store-pics">{s.products.map((p) => <Picture key={p._id} src={p.image} alt="" />)}</span>
+      <span className="store-info">
+        <span className="avatar" aria-hidden>{s.storeName.charAt(0)}</span>
+        <span><b>{s.storeName}</b><small><MapPin size={13} aria-hidden />{s.city} · {plural(s.productCount, 'product')}</small></span>
+      </span>
+      <span className="store-foot"><Stars value={s.averageRating} total={s.ratingCount} /><span className="go">Visit store<ArrowRight size={15} aria-hidden /></span></span>
     </Link>
   );
 }
+
+const Section = ({ title, link, to, children }) => <section className="home-section"><div className="section-head"><h2>{title}</h2>{to && <Link to={to} className="see-all">{link}<ArrowRight size={16} aria-hidden /></Link>}</div>{children}</section>;
 
 export function Home() {
   const stores = useLoad('/stores'), categories = useLoad('/categories'), popular = useLoad('/products?sort=popular'), deals = useLoad('/products?deals=1&sort=discount'), fresh = useLoad('/products?sort=newest');
   return (
     <>
-      <section className="street">
-        <div className="wrap"><h1>Many shops, one cart. Every door is a different seller.</h1><p>Ajrak from Hyderabad, pottery from Multan, chappals from Peshawar. Fill one cart and each shop sends its own package.</p></div>
-        <Load of={stores}>{(list) => <div className="lane" tabIndex={0} role="group" aria-label="Shops">{list.map((s) => <Shopfront key={s._id} s={s} />)}</div>}</Load>
+      <section className="hero">
+        <div className="wrap hero-in">
+          <div>
+            <p className="eyebrow">Multi-vendor marketplace</p>
+            <h1>Shop from many trusted sellers in one place</h1>
+            <p className="lead">Browse products from independent stores across Pakistan, pay once for your whole cart, and track every package until it reaches your door.</p>
+            <div className="hero-actions"><Link className="btn big" to="/products">Start shopping</Link><Link className="btn big quiet" to="/register?role=seller">Become a seller</Link></div>
+          </div>
+          <ul className="perks">
+            <li><Store size={22} aria-hidden /><span><b>Many sellers, one cart</b><small>Each store packs and sends its own package.</small></span></li>
+            <li><Truck size={22} aria-hidden /><span><b>Track every delivery</b><small>See your rider's name, phone and vehicle.</small></span></li>
+            <li><ShieldCheck size={22} aria-hidden /><span><b>Safe payment</b><small>Pay by card or cash on delivery.</small></span></li>
+            <li><Banknote size={22} aria-hidden /><span><b>Easy refunds</b><small>A cancelled card order is refunded automatically.</small></span></li>
+          </ul>
+        </div>
       </section>
-      <div className="wrap page">
-        <div className="section-head"><h2>Shop by category</h2></div>
-        <Load of={categories}>{(list) => <nav className="cats" aria-label="Categories">{list.filter((c) => c.productCount).map((c) => <Link key={c._id} to={`/products?category=${c.slug}`}><Picture src={c.image} /><b>{c.name}</b><small>{plural(c.productCount, 'product')}</small></Link>)}</nav>}</Load>
-        <section className="deals"><div className="section-head"><h2>Biggest discounts</h2><Link to="/products?deals=1&sort=discount">See all offers</Link></div>
-          <Load of={deals}>{(d) => <div className="products">{d.items.slice(0, 5).map((p) => <ProductCard key={p._id} p={p} />)}</div>}</Load></section>
-        <div className="section-head"><h2>Selling well this year</h2><Link to="/products">See all products</Link></div>
-        <Load of={popular}>{(d) => <div className="products">{d.items.slice(0, 10).map((p) => <ProductCard key={p._id} p={p} />)}</div>}</Load>
-        <div className="section-head later"><h2>New in the shops</h2><Link to="/products?sort=newest">See newest</Link></div>
-        <Load of={fresh}>{(d) => <div className="products">{d.items.slice(0, 5).map((p) => <ProductCard key={p._id} p={p} />)}</div>}</Load>
+      <div className="wrap page home">
+        <Section title="Shop by category"><Load of={categories}>{(list) => <nav className="cats" aria-label="Categories">{list.filter((c) => c.productCount).map((c) => <Link key={c._id} to={`/products?category=${c.slug}`}><Picture src={c.image} /><b>{c.name}</b><small>{plural(c.productCount, 'product')}</small></Link>)}</nav>}</Load></Section>
+        <Section title="Top offers" link="All offers" to="/products?deals=1&sort=discount"><Load of={deals}>{(d) => <div className="products">{d.items.slice(0, 5).map((p) => <ProductCard key={p._id} p={p} />)}</div>}</Load></Section>
+        <Section title="Our stores"><Load of={stores}>{(list) => <div className="stores">{list.map((s) => <StoreCard key={s._id} s={s} />)}</div>}</Load></Section>
+        <Section title="Best sellers" link="All products" to="/products"><Load of={popular}>{(d) => <div className="products">{d.items.slice(0, 10).map((p) => <ProductCard key={p._id} p={p} />)}</div>}</Load></Section>
+        <Section title="New arrivals" link="See newest" to="/products?sort=newest"><Load of={fresh}>{(d) => <div className="products">{d.items.slice(0, 5).map((p) => <ProductCard key={p._id} p={p} />)}</div>}</Load></Section>
       </div>
     </>
   );
@@ -93,7 +106,7 @@ export function StorePage() {
   const store = useLoad(`/stores/${slug}`), list = useLoad(`/products?store=${slug}&page=${params.get('page') || 1}`);
   return (
     <Load of={store}>{(s) => <>
-      <section className="store-head" style={{ '--c': s.color }}><span className="awning" aria-hidden /><div className="wrap"><h1>{s.storeName}</h1><p>{s.description}</p><p className="facts"><span><MapPin size={16} aria-hidden />{s.city}</span><Stars value={s.stats.averageRating} total={s.stats.ratingCount} /><span>{plural(s.stats.completedOrders, 'order')} delivered</span></p></div></section>
+      <section className="store-head"><div className="wrap"><span className="avatar big" aria-hidden>{s.storeName.charAt(0)}</span><div><h1>{s.storeName}</h1><p>{s.description}</p><p className="facts"><span><MapPin size={16} aria-hidden />{s.city}</span><Stars value={s.stats.averageRating} total={s.stats.ratingCount} /><span>{plural(s.stats.completedOrders, 'order')} delivered</span></p></div></div></section>
       <div className="wrap page"><Load of={list}>{(d) => d.items.length ? <><div className="products">{d.items.map((p) => <ProductCard key={p._id} p={p} />)}</div><Pages data={d} /></> : <Empty>This shop has no products yet.</Empty>}</Load></div>
     </>}</Load>
   );
@@ -120,13 +133,17 @@ export function ProductPage() {
 }
 function ProductView({ id }) {
   const product = useLoad(`/products/${id}`);
-  const { user, setCartCount } = useSession();
+  const { user, setCartCount, say } = useSession();
   const [quantity, setQuantity] = useState(1);
   const [all, setAll] = useState(false);
   const [run, busy] = useAction();
   const go = useNavigate();
   const add = (then) => {
-    if (!user) return go(`/login?next=/products/${id}`);
+    if (!user) { // a visitor's cart is kept in the browser until they sign up or log in
+      guestCart.add(id, quantity, product.data.stock, Boolean(then));
+      setCartCount(guestCart.count());
+      return then ? go(then) : say('Added to cart');
+    }
     return run(async () => {
       const cart = await api('/cart');
       const had = cart.items.find((i) => i.product._id === id)?.quantity || 0;
@@ -140,15 +157,15 @@ function ProductView({ id }) {
         <div className="detail">
           <Picture src={p.image} alt={p.name} />
           <div>
-            <Link to={`/products?category=${p.category.slug}`}>{p.category.name}</Link>
+            <nav className="crumbs" aria-label="Breadcrumb"><Link to="/products">Products</Link><span aria-hidden>/</span><Link to={`/products?category=${p.category.slug}`}>{p.category.name}</Link></nav>
             <h1>{p.name}</h1>
             <Stars value={p.averageRating} total={p.ratingCount} />
-            <p className="price">{rs(p.price)}{p.discountPercent > 0 && <><s>{rs(p.oldPrice)}</s><em>-{p.discountPercent}%</em></>}</p>
+            <p className="price">{rs(p.price)}{p.discountPercent > 0 && <><s>{rs(p.oldPrice)}</s><span className="badge">-{p.discountPercent}%</span></>}</p>
             <p>{p.description}</p>
-            <p className={p.stock === 0 ? 'sold-out' : p.stock <= 5 ? 'low' : 'muted'}>{p.stock === 0 ? 'Sold out. Check again soon.' : p.stock <= 5 ? `Only ${p.stock} left` : `${p.stock} in stock`}</p>
+            <p className={`stock ${p.stock === 0 ? 'sold-out' : p.stock <= 5 ? 'low' : 'in'}`}>{p.stock === 0 ? 'Sold out. Check again soon.' : p.stock <= 5 ? `Only ${p.stock} left in stock` : 'In stock'}</p>
             {(!user || user.role === 'customer') && p.stock > 0 && <div className="buy"><Quantity value={quantity} max={Math.min(p.stock, 99)} onChange={setQuantity} /><button className="btn big" onClick={() => add()} disabled={busy}>Add to cart</button><button className="btn big buy-now" onClick={() => add('/checkout')} disabled={busy}>Buy now</button></div>}
             <HeartButton id={p._id} name={p.name} text />
-            <Link to={`/stores/${p.seller.slug}`} className="sold-by" style={{ '--c': p.seller.color }}><span className="awning" aria-hidden /><span><b>{p.seller.storeName}</b><small>{p.seller.city}</small></span><Stars value={p.seller.stats.averageRating} total={p.seller.stats.ratingCount} /></Link>
+            <Link to={`/stores/${p.seller.slug}`} className="sold-by"><span className="avatar" aria-hidden>{p.seller.storeName.charAt(0)}</span><span><small>Sold by</small><b>{p.seller.storeName}</b><small>{p.seller.city}</small></span><Stars value={p.seller.stats.averageRating} total={p.seller.stats.ratingCount} /></Link>
           </div>
         </div>
         <section className="review-area" id="reviews">

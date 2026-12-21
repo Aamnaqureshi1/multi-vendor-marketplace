@@ -1,8 +1,27 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 
-const read = () => { try { return localStorage.getItem('multimart-token'); } catch { return null; } };
-let token = read();
-const keep = (t) => { token = t; try { t ? localStorage.setItem('multimart-token', t) : localStorage.removeItem('multimart-token'); } catch { /* private window */ } };
+const local = {
+  get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
+  set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { /* private window */ } },
+};
+let token = local.get('multimart-token');
+const keep = (t) => { token = t; local.set('multimart-token', t || null); };
+
+// A visitor's cart before they have an account. It moves into their real cart when they sign up or log in.
+export const guestCart = {
+  items: () => { try { return JSON.parse(local.get('multimart-guest-cart')) || []; } catch { return []; } },
+  save: (items) => local.set('multimart-guest-cart', items.length ? JSON.stringify(items) : null),
+  count: () => guestCart.items().reduce((t, i) => t + i.quantity, 0),
+  add(id, quantity, stock, replace = false) {
+    const items = guestCart.items(), had = items.find((i) => i.id === id)?.quantity || 0;
+    const q = Math.min(replace ? Math.max(had, quantity) : had + quantity, stock, 99);
+    guestCart.save(had ? items.map((i) => (i.id === id ? { id, quantity: q } : i)) : [...items, { id, quantity: q }]);
+  },
+};
+
+// Where a visitor goes when they must have an account: sign up the first time,
+// log in once this browser has been used with an account before.
+export const authPath = (next) => `${local.get('multimart-has-account') ? '/login' : '/register'}?next=${encodeURIComponent(next)}`;
 
 export async function api(path, { method = 'GET', body } = {}) {
   let res;
@@ -29,8 +48,27 @@ export function Session({ children }) {
     if (!token) setUser(null);
     else api('/auth/me').then(setUser).catch((e) => { if (e.status === 401) keep(null); setUser(null); });
   }, [say]);
-  useEffect(() => { if (user?.role === 'customer') api('/cart').then((c) => setCartCount(c.count)).catch(() => {}); else setCartCount(0); }, [user?._id, user?.role]);
-  const enter = ({ token: t, user: u }) => { keep(t); setUser(u); };
+  useEffect(() => {
+    if (user?.role === 'customer') api('/cart').then((c) => setCartCount(c.count)).catch(() => {});
+    else setCartCount(user === null ? guestCart.count() : 0);
+  }, [user?._id, user?.role, user === null]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Logs the user in and moves anything they put in the cart as a visitor into their account's cart.
+  const enter = async ({ token: t, user: u }) => {
+    keep(t);
+    local.set('multimart-has-account', '1');
+    const waiting = guestCart.items();
+    if (u.role === 'customer' && waiting.length) {
+      const cart = await api('/cart').catch(() => ({ items: [] }));
+      let missed = 0;
+      for (const i of waiting) {
+        const had = cart.items.find((c) => c.product._id === i.id)?.quantity || 0;
+        await api(`/cart/${i.id}`, { method: 'PUT', body: { quantity: Math.min(had + i.quantity, 99) } }).catch(() => { missed += 1; });
+      }
+      guestCart.save([]);
+      if (missed) say(`${missed === 1 ? 'One product' : `${missed} products`} from your cart could not be added: sold out or no longer sold.`, true);
+    }
+    setUser(u);
+  };
   const leave = () => { keep(null); setUser(null); };
   return (
     <Ctx.Provider value={{ user, setUser, config, cartCount, setCartCount, say, enter, leave }}>

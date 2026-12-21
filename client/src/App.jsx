@@ -1,11 +1,11 @@
 import { useEffect } from 'react';
 import { Link, Navigate, NavLink, Outlet, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
 import { Boxes, ChartColumn, ClipboardList, Database, Heart, LogOut, Package, Receipt, Search, Settings, ShoppingCart, Star, Store, Tags, Truck, UserRound, Users } from 'lucide-react';
-import { useSession } from './session.jsx';
+import { authPath, useSession } from './session.jsx';
 import { formData } from './ui.jsx';
 import { Browse, Home, PhotoCredits, ProductPage, StorePage } from './pages/shop.jsx';
 import { Login, Register } from './pages/account.jsx';
-import { Account, CartPage, Checkout, MyReviews, OrderPage, Orders, Overview, PayPage, Payments, Wishlist } from './pages/customer.jsx';
+import { Account, CartPage, Checkout, GuestCart, MyReviews, OrderPage, Orders, Overview, PayPage, Payments, Wishlist } from './pages/customer.jsx';
 import { ReviewsPage } from './pages/reviews.jsx';
 import * as S from './pages/seller.jsx';
 import * as A from './pages/admin.jsx';
@@ -22,25 +22,42 @@ function ShopLayout() {
       <a className="skip" href="#main">Skip to content</a>
       <header className="top"><div className="wrap">
         <Logo />
-        <form role="search" key={q} onSubmit={(e) => go(`/products?q=${encodeURIComponent(formData(e).q.trim())}`)}><Search size={18} aria-hidden /><input name="q" type="search" defaultValue={q} placeholder="Search all shops" aria-label="Search all shops" /></form>
+        <form role="search" key={q} onSubmit={(e) => go(`/products?q=${encodeURIComponent(formData(e).q.trim())}`)}><Search size={18} aria-hidden /><input name="q" type="search" defaultValue={q} placeholder="Search for products" aria-label="Search for products" /></form>
         <nav aria-label="Main">
-          <Link to="/products?deals=1&sort=discount">Offers</Link><NavLink to="/products">Browse</NavLink>
-          {!user && user !== undefined && <><NavLink to="/login">Log in</NavLink><NavLink to="/register">Sign up</NavLink></>}
-          {user?.role === 'customer' && <><NavLink to="/dashboard"><UserRound size={20} aria-hidden />My dashboard</NavLink><NavLink to="/cart" className="cart-link"><ShoppingCart size={20} aria-hidden />Cart{cartCount > 0 && <b>{cartCount}</b>}</NavLink></>}
-          {(user?.role === 'seller' || user?.role === 'admin') && <NavLink to={homeOf(user)}><UserRound size={20} aria-hidden />My dashboard</NavLink>}
+          <NavLink to="/products" end>Products</NavLink><Link to="/products?deals=1&sort=discount">Offers</Link>
+          {(!user || user.role === 'customer') && user !== undefined && <NavLink to="/cart" className="cart-link"><ShoppingCart size={20} aria-hidden />Cart{cartCount > 0 && <b>{cartCount}</b>}</NavLink>}
+          {!user && user !== undefined && <><NavLink to="/login" className="nav-login">Log in</NavLink><Link to="/register" className="btn">Sign up</Link></>}
+          {user && <NavLink to={homeOf(user)} className="nav-account"><UserRound size={20} aria-hidden />{user.role === 'customer' ? 'My account' : 'Dashboard'}</NavLink>}
           {user && <button className="icon-btn" onClick={() => { leave(); go('/'); }} aria-label="Log out" title="Log out"><LogOut size={20} /></button>}
         </nav>
       </div></header>
       <main id="main"><Outlet /></main>
-      <footer className="foot"><div className="wrap"><p><b>MultiMart</b> A semester project for Advanced Database Systems, COMSATS University Islamabad. The shops and people are sample data, and no real money is taken.</p><nav aria-label="Footer"><Link to="/register?role=seller">Open a shop</Link><Link to="/photo-credits">Photo credits</Link></nav></div></footer>
+      <footer className="foot">
+        <div className="wrap foot-grid">
+          <div><Logo /><p>A marketplace where many independent sellers run their own stores, and customers buy from all of them in one cart.</p></div>
+          <nav aria-label="Shop"><h2>Shop</h2><Link to="/products">All products</Link><Link to="/products?deals=1&sort=discount">Offers</Link><Link to="/cart">Cart</Link></nav>
+          <nav aria-label="Sell"><h2>Sell</h2><Link to="/register?role=seller">Open a store</Link><Link to="/login">Seller log in</Link></nav>
+          <nav aria-label="About"><h2>About</h2><Link to="/photo-credits">Photo credits</Link></nav>
+        </div>
+        <div className="wrap foot-note">Semester project, Advanced Database Systems, COMSATS University Islamabad. Shops and people are sample data; no real money is taken.</div>
+      </footer>
     </>
   );
+}
+
+// Visitors can fill a cart before they have an account. Sellers and admins do not shop.
+function CartRoute() {
+  const { user } = useSession();
+  if (user === undefined) return <div className="loading" role="status">Loading</div>;
+  if (!user) return <GuestCart />;
+  if (user.role !== 'customer') return <Navigate to={homeOf(user)} replace />;
+  return <CartPage />;
 }
 
 const MINE = [['/dashboard', 'Overview', ChartColumn], ['/orders', 'My orders', ClipboardList], ['/payments', 'Payments', Receipt], ['/wishlist', 'Wishlist', Heart], ['/my-reviews', 'My reviews', Star], ['/account', 'Account', Settings]];
 function CustomerLayout() {
   const { user } = useSession();
-  return <div className="wrap mine"><aside><p className="who">{user.name}<small>Customer</small></p><nav aria-label="My dashboard">{MINE.map(([to, label, Icon]) => <NavLink key={to} to={to}><Icon size={18} aria-hidden />{label}</NavLink>)}</nav></aside><div className="mine-main"><Outlet /></div></div>;
+  return <div className="wrap mine"><aside><p className="who"><span className="avatar" aria-hidden>{user.name.charAt(0)}</span><span>{user.name}<small>Customer</small></span></p><nav aria-label="My dashboard">{MINE.map(([to, label, Icon]) => <NavLink key={to} to={to}><Icon size={18} aria-hidden />{label}</NavLink>)}</nav></aside><div className="mine-main"><Outlet /></div></div>;
 }
 
 const MENUS = {
@@ -52,7 +69,7 @@ function Dashboard({ role }) {
   const waiting = role === 'seller' && user.store.status !== 'approved';
   return (
     <div className="dash">
-      <aside><Logo /><p className="who">{role === 'seller' ? user.store.storeName : user.name}<small>{role === 'seller' ? 'Seller' : 'Admin'}</small></p>
+      <aside><Logo /><p className="who"><span className="avatar" aria-hidden>{(role === 'seller' ? user.store.storeName : user.name).charAt(0)}</span><span>{role === 'seller' ? user.store.storeName : user.name}<small>{role === 'seller' ? 'Seller' : 'Admin'}</small></span></p>
         <nav aria-label="Dashboard">{MENUS[role].map(([to, label, Icon]) => <NavLink key={to} end={!to} to={`/${role}${to && `/${to}`}`}><Icon size={18} aria-hidden />{label}</NavLink>)}
           <button onClick={leave}><LogOut size={18} aria-hidden />Log out</button></nav></aside>
       <main id="main">{waiting ? <S.Waiting /> : <Outlet />}</main>
@@ -64,7 +81,8 @@ function Only({ role, children }) {
   const { user } = useSession();
   const { pathname, search } = useLocation();
   if (user === undefined) return <div className="loading" role="status">Loading</div>;
-  if (!user) return <Navigate to={`/login?next=${encodeURIComponent(pathname + search)}`} replace />;
+  // A shopper is sent to sign up (or to log in, if this browser has had an account); staff always log in.
+  if (!user) return <Navigate to={role === 'customer' ? authPath(pathname + search) : `/login?next=${encodeURIComponent(pathname + search)}`} replace />;
   if (user.role !== role) return <Navigate to={homeOf(user)} replace />;
   return children;
 }
@@ -83,7 +101,7 @@ export function App() {
         <Route path="photo-credits" element={<PhotoCredits />} />
         <Route path="login" element={<Login />} />
         <Route path="register" element={<Register />} />
-        <Route path="cart" element={mine(<CartPage />)} />
+        <Route path="cart" element={<CartRoute />} />
         <Route path="checkout" element={mine(<Checkout />)} />
         <Route element={mine(<CustomerLayout />)}>
           <Route path="dashboard" element={<Overview />} />
