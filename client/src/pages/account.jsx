@@ -8,7 +8,7 @@ import { homeOf } from '../App.jsx';
 const nextPage = (search, user) => { const n = new URLSearchParams(search).get('next') || ''; return user.role === 'customer' && /^\/(?![/\\])/.test(n) ? n : homeOf(user); };
 
 export function Login() {
-  const { user, enter, config } = useSession();
+  const { user, enter } = useSession();
   const [run, busy] = useAction();
   const go = useNavigate(), { search } = useLocation();
   const [form, setForm] = useState({ email: '', password: '' });
@@ -22,7 +22,6 @@ export function Login() {
         <Field label="Password" type="password" autoComplete="current-password" {...field('password')} />
         <button className="btn big" disabled={busy}>Log in</button>
         <p>New here? <Link to={`/register${search}`}>Create an account</Link></p></form>
-      {config?.demo && <section className="demo"><h2>Sample accounts</h2><p>Choose one to fill in the form. The password for all is Demo@1234.</p><div>{['customer', 'seller', 'admin'].map((r) => <button key={r} className="btn quiet" onClick={() => setForm({ email: `${r}@mart.test`, password: 'Demo@1234' })}>{r.charAt(0).toUpperCase() + r.slice(1)}</button>)}</div></section>}
     </div>
   );
 }
