@@ -47,7 +47,7 @@ export async function placeOrder(user, { addressId, method, expectedTotal }) {
     if (expectedTotal !== total) fail(409, 'A price in your cart has changed. Check the new total and try again.');
     const online = method !== 'cod';
     const [order] = await Order.create([{
-      orderNumber: code('GL'), customer: user._id, customerName: user.name,
+      orderNumber: code('MM'), customer: user._id, customerName: user.name,
       shippingAddress: { label: address.label, line: address.line, city: address.city, phone: address.phone },
       packages, itemsTotal, deliveryTotal, total, paymentMethod: method, paymentStatus: 'pending',
       status: online ? 'awaiting_payment' : 'placed',

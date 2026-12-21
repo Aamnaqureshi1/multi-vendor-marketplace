@@ -30,7 +30,7 @@ Other commands:
 | `npm test` | Runs the automated tests in a separate database |
 | `npm run dev` | Development mode on http://localhost:5173 |
 
-**MongoDB Compass:** while the project runs, connect to `mongodb://127.0.0.1:27018/?directConnection=true` and open the `galli` database.
+**MongoDB Compass:** while the project runs, connect to `mongodb://127.0.0.1:27018/?directConnection=true` and open the `multimart` database.
 
 ## Pages
 
@@ -102,7 +102,7 @@ orders 1--* transactions
 
 Copy `server/.env.example` to `server/.env`. To use Atlas, set `MONGODB_URI`.
 
-**Local MongoDB of your own:** it must be a replica set. Add `replication: replSetName: rs0` to its configuration, restart it, run `rs.initiate()` once in mongosh, and set `MONGODB_URI=mongodb://127.0.0.1:27017/galli?replicaSet=rs0`.
+**Local MongoDB of your own:** it must be a replica set. Add `replication: replSetName: rs0` to its configuration, restart it, run `rs.initiate()` once in mongosh, and set `MONGODB_URI=mongodb://127.0.0.1:27017/multimart?replicaSet=rs0`.
 
 **If the MongoDB download fails** (a college network can block it): use another network once, or use Atlas.
 

@@ -124,7 +124,7 @@ export async function seed() {
     const itemsTotal = packages.reduce((t, p) => t + p.subtotal, 0), deliveryTotal = packages.length * config.deliveryFee;
     const cancelled = packages.filter((p) => p.status === 'cancelled');
     const order = {
-      _id: new mongoose.Types.ObjectId(), orderNumber: `GL-${String(1001 + i)}`, customer: customer._id, customerName: customer.name, shippingAddress: { label: addr.label, line: addr.line, city: addr.city, phone: addr.phone },
+      _id: new mongoose.Types.ObjectId(), orderNumber: `MM-${String(1001 + i)}`, customer: customer._id, customerName: customer.name, shippingAddress: { label: addr.label, line: addr.line, city: addr.city, phone: addr.phone },
       packages, itemsTotal, deliveryTotal, total: itemsTotal + deliveryTotal, paymentMethod: method, paymentStatus: 'paid', createdAt: placed, updatedAt: placed,
     };
     order.status = orderStatus(order);

@@ -6,7 +6,7 @@ import os from 'node:os';
 import fs from 'node:fs';
 import path from 'node:path';
 
-process.env.DATA_DIR = fs.mkdtempSync(path.join(os.tmpdir(), 'galli-test-'));
+process.env.DATA_DIR = fs.mkdtempSync(path.join(os.tmpdir(), 'multimart-test-'));
 process.env.LOCAL_MONGO_PORT = '27029';
 process.env.JWT_SECRET = 'test'; process.env.SANDBOX_GATEWAY_SECRET = 'test';
 process.env.STRIPE_SECRET_KEY = 'sk_test_fake'; process.env.STRIPE_WEBHOOK_SECRET = 'whsec_test';

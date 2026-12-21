@@ -11,7 +11,7 @@ let localServer;
 // MongoDB; data is kept in server/.data/mongo. Transactions need a replica set, which this gives us.
 async function startLocalMongo() {
   const port = Number(process.env.LOCAL_MONGO_PORT || 27018);
-  const uri = `mongodb://127.0.0.1:${port}/galli?replicaSet=rs0`;
+  const uri = `mongodb://127.0.0.1:${port}/multimart?replicaSet=rs0`;
   // Already started by another command of this project (for example "npm run seed" beside "npm start")?
   const running = await mongoose.createConnection(uri, { serverSelectionTimeoutMS: 800 }).asPromise().catch(() => null);
   if (running) { await running.close(); return uri; }

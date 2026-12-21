@@ -1,136 +1,136 @@
 [
  {
   "_id": {
-   "$oid": "6b29415156cf9875c5768e75"
+   "$oid": "6b29610ee232870d92236709"
   },
   "name": "Clothing",
   "slug": "clothing",
   "description": "Suits, kurtas, shawls and caps",
   "createdAt": {
-   "$date": "2026-12-21T15:10:09.045Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T15:10:09.045Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29415156cf9875c5768e76"
+   "$oid": "6b29610ee232870d9223670a"
   },
   "name": "Home decor",
   "slug": "home-decor",
   "description": "Pottery, quilts and lighting",
   "createdAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29415156cf9875c5768e77"
+   "$oid": "6b29610ee232870d9223670b"
   },
   "name": "Footwear",
   "slug": "footwear",
   "description": "Chappals and khussas",
   "createdAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29415156cf9875c5768e78"
+   "$oid": "6b29610ee232870d9223670c"
   },
   "name": "Bags and accessories",
   "slug": "bags-and-accessories",
   "description": "Wallets, belts, bags and bangles",
   "createdAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29415156cf9875c5768e79"
+   "$oid": "6b29610ee232870d9223670d"
   },
   "name": "Electronics",
   "slug": "electronics",
   "description": "Audio, charging and desk gear",
   "createdAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29415156cf9875c5768e7a"
+   "$oid": "6b29610ee232870d9223670e"
   },
   "name": "Books and stationery",
   "slug": "books-and-stationery",
   "description": "Notebooks, pens and pencils",
   "createdAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29415156cf9875c5768e7b"
+   "$oid": "6b29610ee232870d9223670f"
   },
   "name": "Toys and games",
   "slug": "toys-and-games",
   "description": "Games for the whole family",
   "createdAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29415156cf9875c5768e7c"
+   "$oid": "6b29610ee232870d92236710"
   },
   "name": "Food",
   "slug": "food",
   "description": "Dry fruit, honey and biscuits",
   "createdAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "__v": 0
  },
  {
   "_id": {
-   "$oid": "6b29415156cf9875c5768e7d"
+   "$oid": "6b29610ee232870d92236711"
   },
   "name": "Sports",
   "slug": "sports",
   "description": "Cricket and football",
   "createdAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "updatedAt": {
-   "$date": "2026-12-21T15:10:09.046Z"
+   "$date": "2026-12-21T17:25:34.381Z"
   },
   "__v": 0
  }

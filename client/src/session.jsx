@@ -1,8 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 
-const read = () => { try { return localStorage.getItem('galli-token'); } catch { return null; } };
+const read = () => { try { return localStorage.getItem('multimart-token'); } catch { return null; } };
 let token = read();
-const keep = (t) => { token = t; try { t ? localStorage.setItem('galli-token', t) : localStorage.removeItem('galli-token'); } catch { /* private window */ } };
+const keep = (t) => { token = t; try { t ? localStorage.setItem('multimart-token', t) : localStorage.removeItem('multimart-token'); } catch { /* private window */ } };
 
 export async function api(path, { method = 'GET', body } = {}) {
   let res;
