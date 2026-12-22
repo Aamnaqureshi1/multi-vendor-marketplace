@@ -94,8 +94,8 @@ function WrongAccount({ user, role }) {
   return (
     <div className="auth"><div className="auth-card"><Logo />
       <h1>This page is for {KIND[role]} account</h1>
-      <p className="muted">You are logged in as <b>{user.name}</b> ({user.role}). To open this page, log out and log in with {KIND[role]} account.</p>
-      <button className="btn big" onClick={leave}>Log out and log in again</button>
+      <p className="muted">This tab is logged in as <b>{user.name}</b> ({user.role}). You can log in here with {KIND[role]} account; your other tabs stay logged in as they are.</p>
+      <button className="btn big" onClick={leave}>Log in with {KIND[role]} account</button>
       <p className="auth-switch"><Link to={homeOf(user)}>Go back to my account</Link></p>
     </div></div>
   );

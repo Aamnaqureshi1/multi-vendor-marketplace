@@ -4,8 +4,19 @@ const local = {
   get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
   set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { /* private window */ } },
 };
-let token = local.get('multimart-token');
-const keep = (t) => { token = t; local.set('multimart-token', t || null); };
+const tab = {
+  get: (k) => { try { return sessionStorage.getItem(k); } catch { return null; } },
+  set: (k, v) => { try { v == null ? sessionStorage.removeItem(k) : sessionStorage.setItem(k, v); } catch { /* private window */ } },
+};
+// Each tab keeps its own login (sessionStorage), so a customer in one tab and an admin in another
+// tab of the same browser do not replace each other. A new tab starts with the last login made in
+// this browser (localStorage).
+let token = tab.get('multimart-token') || local.get('multimart-token');
+const keep = (t) => {
+  if (!t && local.get('multimart-token') === token) local.set('multimart-token', null); // log out: forget it only if no other tab replaced it
+  token = t; tab.set('multimart-token', t || null);
+  if (t) local.set('multimart-token', t);
+};
 
 // A visitor's cart before they have an account. It moves into their real cart when they sign up or log in.
 export const guestCart = {
